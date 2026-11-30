@@ -1,7 +1,70 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in Capital's Claude project (Offset_Alerts_Sources.md). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-11-28",
+      "added": "2026-11-30",
+      "country": "United Kingdom",
+      "title": "UK plans to award Lockheed Martin UK about £233m to extend the life of Merlin Mk2 helicopters",
+      "summary": "Defence Equipment and Support has published a notice of its intent to award Lockheed Martin UK, as design authority, the demonstration and manufacture phase of the Merlin Mk2 out-of-service-date extension, worth about £233 million. The earliest signing date given is 1 June 2027."
+    },
+    {
+      "date": "2026-11-27",
+      "added": "2026-11-30",
+      "country": "Norway",
+      "title": "Five nations sign a record US$6bn CV90 order with BAE Systems Hägglunds, including 70 vehicles for Norway",
+      "summary": "Sweden, Norway, Finland, Lithuania and the Netherlands signed contracts in Stockholm on 27 November for more than 400 CV90 infantry fighting vehicles from BAE Systems Hägglunds, worth about US$6 billion (€5.5 billion) in total. Norway will receive 70 CV9035 MkIV vehicles, with an option for four more, delivered from 2030 to 2034; chassis and turret assembly will take place in each buying country."
+    },
+    {
+      "date": "2026-11-27",
+      "added": "2026-11-30",
+      "country": "Romania",
+      "title": "Romania orders a second batch of 66 Lynx infantry fighting vehicles from Rheinmetall for about €738m",
+      "summary": "Romania's defence ministry has ordered 66 more Lynx KF41 infantry fighting vehicles from Rheinmetall, worth about €738 million, completing the 298-vehicle framework signed in May 2026, with deliveries from 2028 to 2030. Unlike the first 232 vehicles, which were funded through the EU's SAFE loans, this batch is paid from the national budget."
+    },
+    {
+      "date": "2026-11-27",
+      "added": "2026-11-30",
+      "country": "Denmark",
+      "title": "Denmark to negotiate with Airbus for two air defence missile operations centres",
+      "summary": "Denmark's defence agreement parties have approved negotiations with Airbus Defence and Space for two surface-to-air missile operations centres, at Skalstrup and Tirstrup, as part of the country's ground-based air defence build-up. No value or delivery date has been announced."
+    },
+    {
+      "date": "2026-11-27",
+      "added": "2026-11-30",
+      "country": "Poland",
+      "title": "Poland buys Palantir's Maven Smart System for military planning, worth about US$300m",
+      "summary": "Poland's Ministry of National Defence signed a contract in Warsaw on 27 November for Palantir's Maven Smart System for military operations planning, under its Saturn programme. The contract is worth about US$300 million over five years."
+    },
+    {
+      "date": "2026-11-27",
+      "added": "2026-11-30",
+      "country": "United Kingdom",
+      "title": "UK opens a £550m competition for tactical radio logistics support",
+      "summary": "The Ministry of Defence has launched a competition for Tactical Communications Logistics Support, covering spares, repairs and stock management for military radios, estimated at £550 million excluding VAT. Requests to participate are due by 21 December; the contract is to run from May 2028 to May 2033, with options to 2035."
+    },
+    {
+      "date": "2026-11-26",
+      "added": "2026-11-30",
+      "country": "Denmark",
+      "title": "Denmark awards BAE Systems US$90m for CV90 crew simulators",
+      "summary": "Denmark's defence procurement agency has awarded BAE Systems a contract worth US$90 million for CV90 MkIIIC crew simulators at high, medium and low fidelity, with Slovakia's VRM as co-producer."
+    },
+    {
+      "date": "2026-11-20",
+      "added": "2026-11-30",
+      "country": "Netherlands",
+      "title": "Netherlands to buy two more NH90 naval helicopters by taking up a contract option",
+      "summary": "The Dutch defence ministry has confirmed plans to exercise an option for two more NH90 NFH naval helicopters before 30 December 2026, taking its fleet from 19 to 24. The earlier Dutch NH90 contract was placed through NAHEMA, NATO's NH90 agency."
+    },
+    {
+      "date": "2026-11-20",
+      "added": "2026-11-30",
+      "country": "Saudi Arabia",
+      "title": "US publishes notice of a possible US$24.3bn sale of 48 F-35 fighters to Saudi Arabia",
+      "summary": "The US Federal Register published on 20 November the notice of a possible sale to Saudi Arabia of 48 F-35 aircraft and 49 F135 engines, with a total estimated value of US$24.3 billion, of which US$7.3 billion is major defence equipment. Lockheed Martin and Pratt & Whitney are the prime contractors; the notice says any offset would be agreed between Saudi Arabia and the contractors."
+    },
     {
       "date": "2026-11-26",
       "added": "2026-11-26",
