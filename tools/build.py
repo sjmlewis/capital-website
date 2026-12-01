@@ -622,7 +622,7 @@ FOOTER = f"""
       {brand()}
       <p class="contact">Based in London, United Kingdom. Meetings by appointment.<br><span>{EMAIL}</span><span>{PHONE}</span><a class="li" href="https://www.linkedin.com/in/stephen-lewis-b9716413" rel="noopener">Stephen Lewis on LinkedIn</a></p>
     </div>
-    <div><h4>Guidance and alerts</h4><ul><li><a href="uk-offset-policy.html">UK Offset Policy</a></li><li><a href="industrial-participation.html">About UK offset</a></li><li><a href="offset-alerts.html">Defence sales alerts</a></li></ul></div>
+    <div><h4>Guidance and alerts</h4><ul><li><a href="uk-offset-policy.html">UK Offset Policy</a></li><li><a href="industrial-participation.html">About UK offset</a></li><li><a href="defence-finance-strategy.html">Defence Finance and Investment Strategy</a></li><li><a href="offset-alerts.html">Defence sales alerts</a></li></ul></div>
     <div><h4>Course</h4><ul><li><a href="training.html">Industrial participation course</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="about.html">About Capital Services</a></li><li><a href="advisory.html">Offset advisory (Constructive Edge)</a></li><li><a href="compliance.html">Compliance and ethics</a></li><li><a href="contact.html">Contact</a></li></ul></div>
   </div>
@@ -987,6 +987,66 @@ PAGES["uk-offset-green-book.html"] = dict(title="UK offset and the Green Book", 
       <li>Plan the evidence from day one: the starting position, the UK content, new jobs and who fills them, approvals and exports.</li>
     </ul>
     <div class="note"><b>Our reading, not the Offset Authority's.</b> This page is Capital's reading of the published policy and the Green Book, written on 2 November 2026. The Offset Authority will publish its own valuation guidance, and we will update this page when it does. The <a href="https://www.gov.uk/government/publications/uk-offset-policy/uk-offset-policy">policy</a> and the <a href="https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government/the-green-book-2026">Green Book</a> on GOV.UK are the authority.</div>
+  </div>
+</div></section>
+{band()}""")
+
+# The Defence Finance and Investment Strategy in brief (1 Dec 2026). Same wording as the UK National Offset Council's
+# summary (approved by Stephen on 1 Dec 2026), set in Capital's page style. Sources: the strategy on GOV.UK and the
+# MOD press release for the Defence Investment Summit.
+DFIS_URL = "https://www.gov.uk/government/publications/the-defence-finance-and-investment-strategy"
+SUMMIT_URL = "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion"
+PAGES["defence-finance-strategy.html"] = dict(title="The Defence Finance and Investment Strategy", desc="A plain-English summary of the Defence Finance and Investment Strategy published by the Ministry of Defence on 1 December 2026 at the Defence Investment Summit: what it does, the £16 billion figure, and what it may mean for offset.", body=pagehead(
+    "The Defence Finance and Investment Strategy",
+    "On 1 December 2026, at the first Defence Investment Summit in London, the Ministry of Defence published the Defence Finance and Investment Strategy. It sets out how the Government wants private money to flow into UK defence alongside public spending, and aims to turn the £298 billion Defence Investment Plan into &ldquo;a clearer investment offer for the market&rdquo;. It was shaped by the Defence Investors' Advisory Group and more than 150 people from finance, industry and government.",
+    ["Defence Finance and Investment Strategy"],
+    f'<div class="actions"><a class="btn btn-brass" href="{DFIS_URL}">Read the strategy on GOV.UK</a><a class="btn btn-ghost" href="uk-offset-policy.html">The UK Offset Policy in brief</a></div>') + f"""
+<section class="section" aria-labelledby="why-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="why-title">Why it matters</h2></div>
+  <div class="prose">
+    <p>For years, many defence businesses, especially smaller ones, have said they struggled to open bank accounts, borrow or raise investment simply because they work in defence. In its 2025 Defence Industrial Strategy, the Government called for &ldquo;moving away from a world in which defence is seen as unethical&rdquo;.</p>
+    <p>The new strategy openly acknowledges concerns about &ldquo;debanking&rdquo; and sets out practical steps to tackle them. The Ministry of Defence calls it the start of the most significant collaboration between UK Defence and private finance since the Second World War.</p>
+  </div>
+</div></section>
+
+<section class="section stone" aria-labelledby="does-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="does-title">What the strategy does</h2><p class="sub">The main measures, with the dates the strategy gives.</p></div>
+  <div>
+    <ul class="facts">
+      <li><b>Defence Investment Unit</b><span>A new &ldquo;front door&rdquo; in the Ministry of Defence for investors, working with the Office for Investment. It has been set up and is starting work now.</span></li>
+      <li><b>Defence Investment Roadmap</b><span>A pipeline of investment opportunities in defence. The first edition is due in spring 2027.</span></li>
+      <li><b>Defence Finance Charter</b><span>A voluntary pledge, launched at the summit, for banks and other financial firms to judge each defence business on its own merits rather than excluding the whole sector.</span></li>
+      <li><b>MoD Compliance Passport</b><span>An MoD-checked record a company can show its bank. It covers the company's defence customers, contracts, and export-control and sanctions compliance, without revealing sensitive details. Due in spring 2027.</span></li>
+      <li><b>Trusted Capital Framework</b><span>Clearer rules on who may own or invest in defence businesses and where their money comes from. Guidance is due by summer 2027.</span></li>
+      <li><b>Public finance</b><span>A joint Treasury and MoD taskforce to drive delivery; more money for the British Business Bank, including a new £450 million venture debt product; and support for regional defence clusters.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section" aria-labelledby="bn-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="bn-title">The £16 billion headline</h2></div>
+  <div class="prose">
+    <p>The Ministry of Defence says £16 billion of private capital has been mobilised for UK defence and resilience over the past year, including loans and guarantees, with nearly £1 billion committed in the summit week. The largest items it names are:</p>
+    <ul>
+      <li>JPMorganChase: about £7.6 billion of UK transactions financed or facilitated, nearly half the total</li>
+      <li>National Wealth Fund and British Business Bank: up to £5 billion over four years</li>
+      <li>Citi: a £1.8 billion defence financing package for Ukraine, supporting exports of UK-made equipment</li>
+      <li>Bridgepoint: a partnership with the MoD worth at least £500 million</li>
+      <li>QinetiQ: a £250 million facility backed by UK Export Finance</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section stone" aria-labelledby="off-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="off-title">What it means for offset</h2></div>
+  <div class="prose">
+    <p>The strategy does not mention offset. But it welcomes &ldquo;trusted&rdquo; international investors, and its Roadmap arrives in spring 2027, around the time the UK Offset Policy starts to apply to selected purchases. That raises questions for overseas suppliers and UK companies:</p>
+    <ul>
+      <li>Could overseas suppliers use the Defence Investment Unit and the Roadmap to find UK investments that help meet their offset commitments?</li>
+      <li>Would the Offset Authority give credit for those investments, given that offset activity must be additional and linked to the offset requirement?</li>
+      <li>How will the Trusted Capital Framework apply to investment by overseas defence companies?</li>
+    </ul>
+    <div class="note"><b>A plain-English summary, not legal or investment advice.</b> The <a href="{DFIS_URL}">strategy</a> and the Ministry of Defence's <a href="{SUMMIT_URL}">press release</a> on GOV.UK are the authority. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</div>
   </div>
 </div></section>
 {band()}""")
