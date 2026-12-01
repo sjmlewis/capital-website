@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in Capital's Claude project (Offset_Alerts_Sources.md). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-01",
+      "added": "2026-12-01",
+      "country": "United Kingdom",
+      "title": "UK publishes a Defence Finance and Investment Strategy as private investment in UK defence reaches £16 billion this year",
+      "summary": "At the first Defence Investment Summit in London, the MoD published a strategy to draw more private finance into UK defence, including a Defence Investment Unit for investors, a Defence Finance Charter for banks and a pipeline of investment opportunities due in spring 2027. The MoD says £16 billion of private capital has been mobilised over the past year; the strategy does not mention offset."
+    },
     {
       "date": "2026-11-28",
       "added": "2026-11-30",
