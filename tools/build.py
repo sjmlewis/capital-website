@@ -622,7 +622,7 @@ FOOTER = f"""
       {brand()}
       <p class="contact">Based in London, United Kingdom. Meetings by appointment.<br><span>{EMAIL}</span><span>{PHONE}</span><a class="li" href="https://www.linkedin.com/in/stephen-lewis-b9716413" rel="noopener">Stephen Lewis on LinkedIn</a></p>
     </div>
-    <div><h4>Guidance and alerts</h4><ul><li><a href="uk-offset-policy.html">UK Offset Policy</a></li><li><a href="industrial-participation.html">About UK offset</a></li><li><a href="defence-finance-strategy.html">Defence Finance and Investment Strategy</a></li><li><a href="offset-alerts.html">Defence sales alerts</a></li></ul></div>
+    <div><h4>Guidance and alerts</h4><ul><li><a href="uk-offset-policy.html">UK Offset Policy</a></li><li><a href="industrial-participation.html">About UK offset</a></li><li><a href="defence-finance-strategy.html">Defence Finance and Investment Strategy</a></li><li><a href="policy-papers.html">Policy papers</a></li><li><a href="official-updates.html">Official updates</a></li><li><a href="offset-alerts.html">Defence sales alerts</a></li></ul></div>
     <div><h4>Course</h4><ul><li><a href="training.html">Industrial participation course</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="about.html">About Capital Services</a></li><li><a href="advisory.html">Offset advisory (Constructive Edge)</a></li><li><a href="compliance.html">Compliance and ethics</a></li><li><a href="contact.html">Contact</a></li></ul></div>
   </div>
@@ -886,7 +886,7 @@ PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnersh
 
 PAGES["uk-offset-policy.html"] = dict(title="UK Offset Policy", desc="A plain-English summary of the Ministry of Defence's UK Offset Policy (UK offset and industrial participation), published on 30 October 2026: who it applies to, the GBP 50 million threshold, the 100% obligation, multipliers, credits and milestones.".replace("GBP ", "£"), body=pagehead(
     "The UK Offset Policy",
-    "On 30 October 2026 the Ministry of Defence published the UK Offset Policy. An overseas supplier that wins a large UK defence contract will commit to deliver UK value equal to the contract, through projects agreed with a new Offset Authority. These are the main points.",
+    "On 30 October 2026 the Ministry of Defence published the UK Offset Policy. An overseas supplier that wins a large UK defence contract commits to deliver UK value equal to the contract, through projects agreed with a new Offset Authority. These are the main points.",
     ["UK Offset Policy"],
     '<div class="actions"><a class="btn btn-brass" href="https://www.gov.uk/government/publications/uk-offset-policy/uk-offset-policy">Read the policy on GOV.UK</a><a class="btn btn-ghost" href="offset-alerts.html">Defence sales alerts</a></div>') + f"""
 <section class="section" aria-labelledby="key-title"><div class="wrap two">
@@ -894,17 +894,17 @@ PAGES["uk-offset-policy.html"] = dict(title="UK Offset Policy", desc="A plain-En
   <div>
     <ul class="facts">
       <li><b>When</b><span>Published on 30 October 2026. The Ministry of Defence will publish more detail before it applies offset to defence and security procurements in 2027.</span></li>
-      <li><b>Who</b><span>Overseas suppliers of defence and security equipment, services and support. It may also apply to a UK-registered supplier where a significant part of the work comes from abroad.</span></li>
-      <li><b>Threshold</b><span>Contracts worth £50 million or more. Related contracts may be added together over up to five years.</span></li>
-      <li><b>Obligation</b><span>Normally 100% of the contract value, set out in a separate Offset Agreement signed before the main contract. The projects are agreed afterwards.</span></li>
-      <li><b>Timescale</b><span>Up to ten years, with milestones of 30% by Year 3, 50% by Year 5 and 100% by Year 10.</span></li>
-      <li><b>What counts</b><span>Direct and indirect offset, including contracts with UK companies, technology and know-how transfer, research and development with UK industry and universities, investment, maintenance and support capability, skills and exports.</span></li>
-      <li><b>Approval</b><span>Every project needs the Offset Authority's written approval before it starts, and must be additional to normal business.</span></li>
+      <li><b>Who</b><span>Overseas suppliers of defence or national security materiel, systems, services, support, upgrades and life-cycle activity. It may also apply where a supplier is registered in the UK but a significant part of the contract value comes from abroad.</span></li>
+      <li><b>Threshold</b><span>Contracts worth £50 million or more. Related acquisitions may be added together over up to five years.</span></li>
+      <li><b>Obligation</b><span>Normally 100% of the contract value, in a separate Offset Agreement. The main contract is not signed until the Offset Agreement is in place. Projects are then agreed with the Offset Authority.</span></li>
+      <li><b>Timescale</b><span>Normally up to ten years, with milestones of 30% by the end of Year 3, 50% by Year 5 and 100% by Year 10. The Offset Authority may vary these.</span></li>
+      <li><b>What counts</b><span>Direct offset, tied to what is being bought, and indirect offset, which supports the wider UK defence and security sector: contracts with UK businesses, technology and know-how transfer, research and development with UK universities and industry, investment in UK facilities, maintenance and sustainment capability, training and apprenticeships, and help for UK partners to export.</span></li>
+      <li><b>Approval</b><span>A project is eligible for credit only if the Offset Authority approves it in writing before it starts. Offset activity must be additional to ordinary business.</span></li>
       <li><b>Value</b><span>The Offset Authority values projects with a transparent framework consistent with HM Treasury's Green Book principles. <a href="uk-offset-green-book.html">How the Green Book shapes value</a>.</span></li>
-      <li><b>Multipliers</b><span>Extra credit for priority locations, activities and sectors, such as regional growth, technology transfer, skills, smaller companies and sovereign capability. Details are to be published.</span></li>
-      <li><b>Credits</b><span>Awarded after delivery and checking. Suppliers report each year by 31 March. Credits can be banked, normally for five years.</span></li>
+      <li><b>Multipliers</b><span>Extra credit for priority activities, such as strengthening regional clusters and supply chains, developing frontier technologies, apprenticeships and critical skills, opportunities for SMEs and mid-tier firms, and sovereign capability. Details are to be published.</span></li>
+      <li><b>Credits</b><span>Normally awarded in arrears, after delivery and verification. Suppliers report by 31 March each year. Banked credit normally expires after five years.</span></li>
       <li><b>Remedies</b><span>Compensation for a missed milestone is normally at least 10% of the value not delivered at that milestone. Penalties are a last resort, for suppliers that do not engage with the policy.</span></li>
-      <li><b>Transparency</b><span>A public list of the companies with offset agreements and the value they still have to deliver.</span></li>
+      <li><b>Transparency</b><span>The Offset Authority will keep a public list of suppliers with Offset Agreements and the value each still has to deliver.</span></li>
     </ul>
     <div class="note" style="margin-top:28px;max-width:none"><b>A summary, not legal advice.</b> The policy on <a href="https://www.gov.uk/government/publications/uk-offset-policy/uk-offset-policy">GOV.UK</a> is the authority. Further guidance, including the multipliers and the Offset Authority's procedures, is due to be published.</div>
   </div>
@@ -1048,6 +1048,123 @@ PAGES["defence-finance-strategy.html"] = dict(title="The Defence Finance and Inv
     </ul>
     <div class="note"><b>A plain-English summary, not legal or investment advice.</b> The <a href="{DFIS_URL}">strategy</a> and the Ministry of Defence's <a href="{SUMMIT_URL}">press release</a> on GOV.UK are the authority. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</div>
   </div>
+</div></section>
+{band()}""")
+
+# ---------------------------------------------------------------- policy papers and official updates
+# These two pages mirror the UK National Offset Council's (nationaloffsetcouncil.uk/papers.html and /updates.html);
+# Stephen asked on 1 Dec 2026 for everything on the Council site to appear on this site too. Keep PAPERS in step
+# with PAPERS in the Council's tools/build_noc.py. The official updates come from tools/gov_updates.json, which the
+# "Weekly offset alerts" workflow copies every hour from nationaloffsetcouncil.uk/data/gov_updates.json.
+GOVUK = {
+    "policy": "https://www.gov.uk/government/publications/uk-offset-policy/uk-offset-policy",
+    "greenbook": "https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government/the-green-book-2026",
+    "sdr": "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad",
+    "dis": "https://www.gov.uk/government/publications/defence-industrial-strategy-2025-making-defence-an-engine-for-growth",
+    "dip": "https://www.gov.uk/government/publications/the-defence-investment-plan",
+    "dfis": DFIS_URL,
+    "footprint": "https://www.gov.uk/government/publications/uk-defence-footprint-2026-rearm-the-country-reindustrialise-our-communities",
+    "lis": "https://www.gov.uk/government/publications/land-industrial-strategy",
+    "nsbs": "https://www.gov.uk/government/publications/refresh-to-the-national-shipbuilding-strategy",
+    "cas": "https://www.gov.uk/government/publications/combat-air-strategy-an-ambitious-vision-for-the-future",
+    "dss": "https://www.gov.uk/government/publications/defence-space-strategy-operationalising-the-space-domain",
+}
+PAPERS = [
+    ("UK offset", [
+        ("The UK Offset Policy", "policy", "Ministry of Defence", "30 October 2026",
+         "The policy itself: when offset applies, the obligation, the Offset Authority and how credit is given.",
+         ("The UK Offset Policy in brief", "uk-offset-policy.html")),
+        ("The Green Book (2026)", "greenbook", "HM Treasury", "February 2026",
+         "Government guidance on appraisal. The Offset Authority's value framework will be consistent with its principles.",
+         ("UK offset and the Green Book", "uk-offset-green-book.html")),
+    ]),
+    ("Defence and industry", [
+        ("The Strategic Defence Review 2025: Making Britain Safer", "sdr", "Ministry of Defence", "2 June 2025",
+         "The government's root-and-branch review of UK Defence.", None),
+        ("Defence Industrial Strategy 2025: Making Defence an Engine for Growth", "dis", "Ministry of Defence", "8 September 2025",
+         "The defence sector plan of the UK's Modern Industrial Strategy.", None),
+        ("The Defence Investment Plan", "dip", "Ministry of Defence", "30 June 2026",
+         "The major investment choices for UK Defence, backed by £298 billion over four years.", None),
+        ("The Defence Finance and Investment Strategy", "dfis", "Ministry of Defence", "1 December 2026",
+         "How the Government will draw private finance and investment into UK defence, alongside public spending.",
+         ("The Defence Finance and Investment Strategy in brief", "defence-finance-strategy.html")),
+        ("UK Defence Footprint 2026", "footprint", "Ministry of Defence", "27 October 2026",
+         "The Ministry of Defence's report on its spending with UK industry and the jobs it supports.", None),
+    ]),
+    ("Land, sea, air and space", [
+        ("Land Industrial Strategy", "lis", "Ministry of Defence", "May 2022",
+         "How the Army, the wider Ministry of Defence and industry will work together on land capability.", None),
+        ("Refresh to the National Shipbuilding Strategy", "nsbs", "Ministry of Defence", "March 2022",
+         "Naval and civil shipbuilding, with a 30-year pipeline of more than 150 government vessels.", None),
+        ("Combat Air Strategy: An ambitious vision for the future", "cas", "Ministry of Defence", "July 2018",
+         "The UK's strategic approach to its combat air sector.", None),
+        ("Defence Space Strategy: Operationalising the Space Domain", "dss", "Ministry of Defence", "February 2022",
+         "How Defence will protect and defend UK and allied interests in space.", None),
+    ]),
+]
+
+def paper_list(items):
+    rows = []
+    for title, key, by, when_text, text, also in items:
+        extra = f'<p class="a-sum">Our summary: <a href="{also[1]}">{also[0]}</a></p>' if also else ""
+        rows.append(f"""<li>
+      <div class="a-meta"><b>{html.escape(by)}</b><span>{html.escape(when_text)}</span></div>
+      <div>
+        <h3 class="a-title"><a href="{GOVUK[key]}">{html.escape(title)}</a></h3>
+        <p class="a-sum">{html.escape(text)}</p>{extra}
+      </div>
+    </li>""")
+    return '<ul class="alerts">' + "\n    ".join(rows) + "</ul>"
+
+PAGES["policy-papers.html"] = dict(title="Policy papers", current="uk-offset-policy.html", desc="Official documents for anyone working with UK offset: the UK Offset Policy, the Green Book, the Strategic Defence Review, the Defence Industrial Strategy, the Defence Investment Plan, the Defence Finance and Investment Strategy, and the land, sea, air and space strategies.", body=pagehead(
+    "Policy papers",
+    "Official documents for anyone working with UK offset. Each title links to the document on GOV.UK, which holds the current version.",
+    ["Policy papers"]) + "".join(f"""
+<section class="section{' stone' if i % 2 else ''}" aria-labelledby="pp{i}-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="pp{i}-title">{name}</h2></div>
+  <div>{paper_list(items)}{'<div class="note" style="margin-top:28px">The land, sea, air and space strategies were published before the 2025 Strategic Defence Review and the Defence Industrial Strategy, which now set the overall direction.</div>' if i == len(PAPERS) - 1 else ''}</div>
+</div></section>""" for i, (name, items) in enumerate(PAPERS)) + f"""
+{band()}""")
+
+try:
+    with open(os.path.join(ROOT, "gov_updates.json")) as f:
+        _GU = json.load(f)
+except FileNotFoundError:
+    _GU = {"checked": "", "items": []}
+
+def _long_date(iso):
+    """'2026-10-30' -> '30 October 2026'."""
+    if not iso:
+        return ""
+    d = datetime.date.fromisoformat(iso[:10])
+    return f"{d.day} {d.strftime('%B %Y')}"
+
+def update_list(items):
+    rows = []
+    for it in items:
+        when_text = f"Published {_long_date(it.get('published', ''))}"
+        if it.get("updated") and it["updated"] != it.get("published"):
+            when_text += f" · Updated {_long_date(it['updated'])}"
+        orgs = ", ".join(it.get("orgs") or [])
+        note = f'<p class="a-sum"><i>{html.escape(it["note"])}</i></p>' if it.get("note") else ""
+        rows.append(f"""<li>
+      <div class="a-meta"><b>{html.escape(it.get('type') or 'Publication')}</b><span>{html.escape(when_text)}</span></div>
+      <div>
+        <h3 class="a-title"><a href="{html.escape(it['link'])}">{html.escape(it['title'])}</a></h3>
+        <p class="a-sum">{html.escape(it.get('summary') or '')}</p>{note}<p class="a-sum">{html.escape(orgs)}</p>
+      </div>
+    </li>""")
+    return ('<ul class="alerts">' + "\n    ".join(rows) + "</ul>") if rows else '<p class="sub">No updates yet.</p>'
+
+_GU_CHECKED = f"Last checked {_long_date(_GU.get('checked', ''))}. " if _GU.get("checked") else ""
+PAGES["official-updates.html"] = dict(title="Official updates", current="uk-offset-policy.html", desc="Publications on UK offset from the Ministry of Defence, newest first, updated automatically from GOV.UK.", body=pagehead(
+    "Official updates",
+    "Publications on UK offset from the Ministry of Defence, newest first. The list updates itself from GOV.UK, and each title links to the official page.",
+    ["Official updates"]) + f"""
+<section class="section" aria-labelledby="upd-title"><div class="wrap">
+  <div class="sechead"><div><span class="kicker" aria-hidden="true"></span><h2 class="h2" id="upd-title">Latest publications</h2></div></div>
+  {update_list(_GU.get("items", []))}
+  <p class="retain">{_GU_CHECKED}Titles and summaries are GOV.UK's own, and GOV.UK holds the current version of each document. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
 </div></section>
 {band()}""")
 

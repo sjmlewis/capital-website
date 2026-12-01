@@ -1,0 +1,129 @@
+{
+  "checked": "2026-12-01",
+  "items": [
+    {
+      "path": "/government/publications/uk-offset-policy",
+      "link": "https://www.gov.uk/government/publications/uk-offset-policy",
+      "title": "UK Offset Policy",
+      "summary": "Securing additional UK industrial, capability, and economic benefit from selected overseas defence and security procurements.",
+      "type": "Policy paper",
+      "orgs": [
+        "Ministry of Defence"
+      ],
+      "published": "2026-10-30",
+      "updated": "2026-10-30",
+      "note": "",
+      "stamp": "2026-10-30T00:01:00Z"
+    },
+    {
+      "path": "/government/news/defence-contracts-to-prioritise-british-jobs-and-skills",
+      "link": "https://www.gov.uk/government/news/defence-contracts-to-prioritise-british-jobs-and-skills",
+      "title": "Defence contracts to prioritise British jobs and skills",
+      "summary": "Overseas firms winning UK defence contracts to be required to invest benefits back into the UK under new Offsets policy.",
+      "type": "Press release",
+      "orgs": [
+        "Ministry of Defence",
+        "HM Treasury"
+      ],
+      "published": "2026-10-30",
+      "updated": "2026-10-30",
+      "note": "",
+      "stamp": "2026-10-30T00:01:00Z"
+    },
+    {
+      "path": "/government/speeches/minister-for-defence-readiness-and-industry-luke-pollard-mp-keynote-speech-at-dprte-2026",
+      "link": "https://www.gov.uk/government/speeches/minister-for-defence-readiness-and-industry-luke-pollard-mp-keynote-speech-at-dprte-2026",
+      "title": "Minister for Defence Readiness and Industry, Luke Pollard MP, Keynote Speech at DPRTE 2026",
+      "summary": "The Minister for Defence Readiness and Industry, Luke Pollard MP, opened the two-day DPRTE 2026 conference with a keynote speech addressing topics such as procurement, innovation and skills.",
+      "type": "Speech",
+      "orgs": [
+        "Ministry of Defence"
+      ],
+      "published": "2026-03-25",
+      "updated": "2026-03-25",
+      "note": "",
+      "stamp": "2026-03-25T14:58:00Z"
+    },
+    {
+      "path": "/government/consultations/defence-industrial-strategy-dis-offset-written-consultation",
+      "link": "https://www.gov.uk/government/consultations/defence-industrial-strategy-dis-offset-written-consultation",
+      "title": "Defence Industrial Strategy (DIS) Offset Written Consultation",
+      "summary": "This consultation seeks input on three questions on key aspects of offset policies. The policies support the Defence Industrial Strategy commitment to explore measures to support UK-based businesses.",
+      "type": "Consultation",
+      "orgs": [
+        "Ministry of Defence"
+      ],
+      "published": "2025-10-23",
+      "updated": "2025-10-23",
+      "note": "",
+      "stamp": "2025-10-23T09:00:12Z"
+    },
+    {
+      "path": "/government/news/government-launches-back-british-industry-call-to-action-to-boost-uk-jobs-businesses-and-skills",
+      "link": "https://www.gov.uk/government/news/government-launches-back-british-industry-call-to-action-to-boost-uk-jobs-businesses-and-skills",
+      "title": "Government launches 'Back British' industry call to action to boost UK jobs, businesses, and skills",
+      "summary": "New measures will look to ensure that UK defence investment — even with overseas companies — benefits British business, British jobs and British skills",
+      "type": "Press release",
+      "orgs": [
+        "Ministry of Defence"
+      ],
+      "published": "2025-10-23",
+      "updated": "2025-10-23",
+      "note": "",
+      "stamp": "2025-10-22T23:00:00Z"
+    },
+    {
+      "path": "/government/speeches/defence-secretarys-dsei-2025-keynote-speech",
+      "link": "https://www.gov.uk/government/speeches/defence-secretarys-dsei-2025-keynote-speech",
+      "title": "Defence Secretary's DSEI 2025 Keynote Speech",
+      "summary": "The Defence Secretary delivered the closing speech at Defence and Security Equipment International (DSEI) 2025.",
+      "type": "Speech",
+      "orgs": [
+        "Ministry of Defence"
+      ],
+      "published": "2025-09-11",
+      "updated": "2025-09-11",
+      "note": "",
+      "stamp": "2025-09-10T23:00:00Z"
+    },
+    {
+      "path": "/government/speeches/defence-secretary-defence-investment-summit-speech",
+      "link": "https://www.gov.uk/government/speeches/defence-secretary-defence-investment-summit-speech",
+      "title": "Defence Secretary Defence Investment Summit Speech",
+      "summary": "The Defence Secretary gave a speech at the Defence Investment Summit on 10 September 2025",
+      "type": "Speech",
+      "orgs": [
+        "Ministry of Defence"
+      ],
+      "published": "2025-09-10",
+      "updated": "2025-09-10",
+      "note": "",
+      "stamp": "2025-09-09T23:00:00Z"
+    },
+    {
+      "path": "/government/speeches/minister-for-defence-procurement-and-industry-luke-pollard-statement-on-defence-industrial-strategy",
+      "link": "https://www.gov.uk/government/speeches/minister-for-defence-procurement-and-industry-luke-pollard-statement-on-defence-industrial-strategy",
+      "title": "Minister for Defence Procurement and Industry, Luke Pollard, statement on Defence Industrial Strategy",
+      "summary": "Minister of State, Luke Pollard delivers at statement to the House of Commons on Monday 8 September 2025 to launch the Defence Industrial Strategy",
+      "type": "Oral statement to Parliament",
+      "orgs": [
+        "Ministry of Defence"
+      ],
+      "published": "2025-09-09",
+      "updated": "2025-09-09",
+      "note": "",
+      "stamp": "2025-09-09T11:39:32Z"
+    }
+  ],
+  "seen": {
+    "/government/news/army-solar-farm-powers-greener-future-at-larkhill-garrison": "2026-07-20T13:17:10Z",
+    "/government/news/new-targets-installed-at-holbeach-to-enhance-defence-training": "2026-05-12T11:09:14Z",
+    "/government/publications/ministry-of-defence-form-680-procedure-guidance": "2025-07-07T08:10:01Z",
+    "/government/publications/mod-small-and-medium-sized-enterprise-sme-action-plan": "2026-07-21T09:40:00Z",
+    "/government/publications/nuclear-regulatory-taskforce": "2025-11-24T00:01:03Z",
+    "/government/publications/the-european-union-defence-and-security-public-contracts-regulations-dspcr-2011": "2025-02-27T12:20:43Z",
+    "/government/statistics/mod-common-law-compensation-claims-statistics-202425": "2026-08-27T08:30:06Z",
+    "/government/statistics/mod-trade-industry-and-contracts-2025": "2026-03-12T09:30:04Z",
+    "/government/statistics/uk-defence-export-statistics-2024": "2026-03-05T09:30:00Z"
+  }
+}

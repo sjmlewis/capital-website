@@ -13,4 +13,6 @@ Defence sales alerts (the Home page strip and panel, and `offset-alerts.html`; t
 
 `alerts.json` is the permanent record: never delete an item. The site shows only items added in the last three weeks (at least eight are always shown), so older alerts fall off the pages but stay in the file. The Home page shows the newest nine as cards and cycles the newest ten in the "Sales wire" strip under the header; the alerts page groups the items by the week they were added.
 
+Content shared with the UK National Offset Council (nationaloffsetcouncil.uk): since 1 December 2026, everything on the Council's site also appears here. The policy summaries (`uk-offset-policy.html`, `uk-offset-green-book.html`, `defence-finance-strategy.html`) and the Policy papers list (`policy-papers.html`, `PAPERS` in `tools/build.py`) are kept in step by hand with the Council's `tools/build_noc.py`. The Official updates page (`official-updates.html`) is built from `tools/gov_updates.json`, which the "Weekly offset alerts" workflow copies every hour from the Council's `data/gov_updates.json`. The defence sales alerts come from the same OneDrive feed for both sites.
+
 Styles live in `styles.css`; the small amount of script (menu, copy buttons, the drawing behind the navy bands) is in `site.js`.

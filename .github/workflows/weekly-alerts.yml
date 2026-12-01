@@ -6,6 +6,10 @@ name: Weekly offset alerts
 # draft branch and on main (the public review copy). It never deletes alerts
 # and never changes anything except tools/alerts.json, index.html and
 # offset-alerts.html. The OneDrive link is kept in the secret ALERTS_FEED_URL.
+# It also copies the UK National Offset Council's list of official GOV.UK
+# updates (nationaloffsetcouncil.uk/data/gov_updates.json) into
+# tools/gov_updates.json, so official-updates.html matches the Council's page
+# (Stephen asked on 1 Dec 2026 for the two sites to carry the same content).
 
 on:
   schedule:
@@ -47,6 +51,16 @@ jobs:
             -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36" \
             -o /tmp/feed.json "${FEED_URL}${SEP}download=1"
           head -c 300 /tmp/feed.json; echo
+
+      - name: Copy the official updates from the Council site
+        run: |
+          # A failed or odd download keeps the current list; it never stops the alerts.
+          if curl -sSfL --retry 3 --max-time 60 -o /tmp/gov_updates.json "https://nationaloffsetcouncil.uk/data/gov_updates.json" \
+             && python3 -c "import json; d=json.load(open('/tmp/gov_updates.json')); assert isinstance(d.get('items'), list) and len(d['items']) < 200"; then
+            cp /tmp/gov_updates.json tools/gov_updates.json
+          else
+            echo "Could not copy the Council's official updates; keeping the current list."
+          fi
 
       - name: Add new alerts to tools/alerts.json
         run: |
@@ -114,10 +128,10 @@ jobs:
       - name: Rebuild the pages
         run: python3 tools/build.py
 
-      - name: Check only the alert files changed
+      - name: Check only the alert and update files changed
         run: |
           git status --porcelain
-          BAD=$(git status --porcelain | awk '{print $2}' | grep -vxE 'tools/alerts.json|index.html|offset-alerts.html' || true)
+          BAD=$(git status --porcelain | awk '{print $2}' | grep -vxE 'tools/alerts.json|index.html|offset-alerts.html|tools/gov_updates.json|official-updates.html' || true)
           if [ -n "$BAD" ]; then echo "Stopping: unexpected files changed: $BAD"; exit 1; fi
 
       - name: Publish
