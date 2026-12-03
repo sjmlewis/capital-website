@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in the 'Website alerts: sources (private)' table of the Offset Opportunity Monitor's Programme Register (a Claude Doc). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-03",
+      "country": "Poland",
+      "title": "PGZ to gain Barracuda-500 cruise missile technology under its deal with Anduril",
+      "summary": "Poland's state-owned PGZ says its deal with Anduril Industries covers Barracuda-500 long-range cruise missiles and the transfer of technology to build the missiles and their launchers in Poland. Production depends on approvals and a firm order from the Polish Armed Forces; no value has been published."
+    },
+    {
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "country": "Norway",
+      "title": "Hanwha Aerospace and Nammo agree to upgrade Nammo's artillery test centre at Raufoss",
+      "summary": "Hanwha Aerospace and Nammo Raufoss signed a deal on 2 December to upgrade Nammo's test centre at Raufoss for 155 mm ammunition work, due to finish in 2028, with Hanwha providing training and technical support. Hanwha describes it as an important step in fulfilling its offset obligations in Norway; no value has been published."
+    },
+    {
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "country": "Morocco",
+      "title": "IAI, Elbit and Rafael announce joint ventures with Morocco's Al Nasr Industries",
+      "summary": "Israel Aerospace Industries, Elbit Systems and Rafael announced partnerships with Morocco's Al Nasr Industries and Systems on 1 and 2 December, including an Elbit 50/50 holding company and a Rafael joint venture to make military products in Morocco for the Royal Armed Forces. No products, purchases or values have been published."
+    },
+    {
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "country": "Netherlands",
+      "title": "US Army orders up to US$462m of L3Harris Falcon IV radios for Dutch forces",
+      "summary": "The US Army has ordered L3Harris Falcon IV communications systems and accessories for the Netherlands through Foreign Military Sales, worth up to US$462 million, under a long-term agreement signed in 2025."
+    },
+    {
+      "date": "2026-11-13",
+      "added": "2026-12-03",
+      "country": "Finland",
+      "title": "Finland buys two Cessna Citation Ascend jets from Textron to replace its Learjets",
+      "summary": "Finland's defence ministry authorised on 13 November the purchase of two Textron Aviation Cessna Citation Ascend jets for the Air Force, with eight options for training and tools, worth about €36.3 million before VAT. The jets are due in 2028."
+    },
     {
       "date": "2026-12-01",
       "added": "2026-12-01",
