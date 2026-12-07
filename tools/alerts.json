@@ -1,7 +1,78 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in the 'Website alerts: sources (private)' table of the Offset Opportunity Monitor's Programme Register (a Claude Doc). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-05",
+      "added": "2026-12-07",
+      "country": "Belgium",
+      "title": "Belgium revises its 2017 economic-return protocol, to become a royal decree in 2027",
+      "summary": "Belgium's economy minister says the 2017 protocol between Defence and the Federal Public Service Economy on economic returns from defence purchases has been substantially reworked and is to become a royal decree in 2027. The economy service will assess market potential a year earlier and take account of whole-life costs.",
+      "tag": "Rules"
+    },
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "country": "Luxembourg",
+      "title": "Luxembourg reported in exclusive talks with Eurosam for two SAMP/T NG air defence systems",
+      "summary": "Luxembourg's defence ministry is reported to be in exclusive negotiations with Eurosam for two SAMP/T NG air defence systems with a large batch of ASTER 30 B1NT missiles, estimated at about €3 billion. An announcement is expected in the first half of 2027 and signature in 2028; Luxembourg has not asked for an EU SAFE loan for it."
+    },
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "country": "Indonesia",
+      "title": "Indonesia orders 12 Pilatus PC-21 trainer aircraft",
+      "summary": "The Indonesian Air Force has ordered 12 next-generation PC-21 trainers from Switzerland's Pilatus, as launch customer, with ground-based training devices and a training management system. Deliveries are due in 2029; no value has been disclosed."
+    },
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "country": "Norway",
+      "title": "Norway chooses UK-built AW101 helicopters for its Type 26 frigates",
+      "summary": "Norway's defence minister announced in Shetland that Norway intends to buy Leonardo AW101-600 anti-submarine helicopters, to be built at Yeovil in the UK, for its new Type 26 frigates. The number and value have not been published, and the UK and Norway committed to deepen industrial cooperation."
+    },
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "country": "Bulgaria",
+      "title": "Bulgaria's Parliament approves counter-drone systems worth up to €125m",
+      "summary": "Bulgaria's Parliament voted 155 to 0 on 3 December to approve buying drone detection and counter-drone systems for up to €125 million: up to 10 mobile and 10 relocatable systems in a first phase of €85 million, then upgrades and interceptors. The project runs from 2026 to 2034; no supplier has been named."
+    },
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "country": "Poland",
+      "title": "Poland and Spain award Airbus up to €4.5bn for seven A330 MRTT tanker aircraft",
+      "summary": "Poland (up to four aircraft, €2,565 million awarded) and Spain (up to three, €1,935 million) have published the award of their A330 MRTT tanker contracts with Airbus, signed in November under a seven-year framework linked to the EU's SAFE instrument. Assembly and conversion take place at Getafe in Spain."
+    },
+    {
+      "date": "2026-12-02",
+      "added": "2026-12-07",
+      "country": "Belgium",
+      "title": "Belgian Parliament committee backs 11 more F-35A fighters, taking the fleet to 45",
+      "summary": "The Belgian Chamber's military purchases committee gave a positive opinion on 2 December to buying 11 more F-35A aircraft, taking Belgium's fleet to 45, and the file now goes to the Council of Ministers. The defence minister put the total cost of the fleet at €20 billion over 42 years."
+    },
+    {
+      "date": "2026-12-02",
+      "added": "2026-12-07",
+      "country": "Brazil",
+      "title": "Brazil sets up a joint purchase of 12 air defence batteries for its armed forces",
+      "summary": "A Brazilian defence ministry order of 2 December sets the basis for a joint purchase, led by the Army, of 12 air defence batteries, six medium-range and six long-range, shared between the Army, Navy and Air Force. No supplier has been chosen and no total value has been published."
+    },
+    {
+      "date": "2026-12-01",
+      "added": "2026-12-07",
+      "country": "United Arab Emirates",
+      "title": "UAE reported in final talks to buy BrahMos missile systems from India, worth about US$800m",
+      "summary": "The UAE is reported to be in the final stage of talks with India for at least five BrahMos systems, including coastal anti-ship batteries, worth about US$800 million, with signature expected in early 2027."
+    },
+    {
+      "date": "2026-11",
+      "added": "2026-12-07",
+      "country": "Jordan",
+      "title": "US approves a possible US$100m sale of APKWS II guided rockets to Jordan",
+      "summary": "The US has approved a possible sale to Jordan of up to 1,500 APKWS II laser-guided rockets or guidance sections from BAE Systems, estimated at US$100 million. The US notice says it knows of no proposed offset."
+    },
     {
       "date": "2026-12-03",
       "added": "2026-12-03",
