@@ -1083,7 +1083,7 @@ PAGES["early-market-engagement.html"] = dict(title="The Early Market Engagement 
     "The Early Market Engagement Playbook: what it means for UK suppliers",
     "On 8 December 2026 the Ministry of Defence published the Defence Early Market Engagement Playbook. It explains how Defence will talk to industry about a military problem before it sets a requirement or launches a competition, so that companies of every size, including SMEs and firms new to defence, can help shape Defence's early decisions on capability. It was written with industry, through the Defence Industrial Joint Council and ADS, the trade association.",
     ["Early Market Engagement Playbook"],
-    f'<div class="actions"><a class="btn btn-brass" href="{EME_URL}">Read the playbook on GOV.UK</a><a class="btn btn-ghost" href="uk-offset-policy.html">The UK Offset Policy in brief</a></div>') + f"""
+    f'<div class="actions"><a class="btn btn-brass" href="#help-title">How Capital helps UK suppliers</a><a class="btn btn-ghost" href="{EME_URL}">Read the playbook on GOV.UK</a></div>') + f"""
 <section class="section" aria-labelledby="why-title"><div class="wrap two">
   <div><span class="kicker" aria-hidden="true"></span><h2 id="why-title">Why it matters</h2></div>
   <div class="prose">
