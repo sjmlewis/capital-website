@@ -622,7 +622,7 @@ FOOTER = f"""
       {brand()}
       <p class="contact">Based in London, United Kingdom. Meetings by appointment.<br><span>{EMAIL}</span><span>{PHONE}</span><a class="li" href="https://www.linkedin.com/in/stephen-lewis-b9716413" rel="noopener">Stephen Lewis on LinkedIn</a></p>
     </div>
-    <div><h4>Guidance and alerts</h4><ul><li><a href="uk-offset-policy.html">UK Offset Policy</a></li><li><a href="industrial-participation.html">About UK offset</a></li><li><a href="defence-finance-strategy.html">Defence Finance and Investment Strategy</a></li><li><a href="policy-papers.html">Policy papers</a></li><li><a href="official-updates.html">Official updates</a></li><li><a href="offset-alerts.html">Defence sales alerts</a></li></ul></div>
+    <div><h4>Guidance and alerts</h4><ul><li><a href="uk-offset-policy.html">UK Offset Policy</a></li><li><a href="industrial-participation.html">About UK offset</a></li><li><a href="defence-finance-strategy.html">Defence Finance and Investment Strategy</a></li><li><a href="early-market-engagement.html">Early Market Engagement Playbook</a></li><li><a href="policy-papers.html">Policy papers</a></li><li><a href="official-updates.html">Official updates</a></li><li><a href="offset-alerts.html">Defence sales alerts</a></li></ul></div>
     <div><h4>Course</h4><ul><li><a href="training.html">Industrial participation course</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="about.html">About Capital Services</a></li><li><a href="advisory.html">Offset advisory (Constructive Edge)</a></li><li><a href="compliance.html">Compliance and ethics</a></li><li><a href="contact.html">Contact</a></li></ul></div>
   </div>
@@ -1051,6 +1051,134 @@ PAGES["defence-finance-strategy.html"] = dict(title="The Defence Finance and Inv
 </div></section>
 {band()}""")
 
+# The Early Market Engagement Playbook in brief (8 Dec 2026). Same wording as the UK National Offset Council's summary
+# (early-market-engagement.html in its tools/build_noc.py), set in Capital's page style, with Capital's own contact band.
+# Drafted 8 Dec 2026 for Stephen's approval. Sources: the playbook on GOV.UK and the MOD news story.
+EME_URL = "https://assets.publishing.service.gov.uk/media/6b17e8f18265074ba5ae2512/Early_Market_Engagement__EME__Playbook.pdf"
+EME_NEWS_URL = "https://www.gov.uk/government/news/national-armaments-publishes-early-market-engagement-playbook"
+EME_MAILBOX = "DefComrcl-Early-Market-Engmt@mod.gov.uk"
+# Second draft (8 Dec 2026): adds Where UK suppliers fit, What to aim for, How Capital helps and Why work with Capital.
+PA16_URL = "https://www.legislation.gov.uk/ukpga/2023/54/section/16"
+PME_GUIDE_URL = "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-preliminary-market-engagement-html"
+PAGES["early-market-engagement.html"] = dict(title="The Early Market Engagement Playbook: what it means for UK suppliers", desc="A plain-English guide to the Ministry of Defence's Early Market Engagement Playbook, published on 8 December 2026: how Defence will involve industry before it sets requirements, where UK suppliers fit in a new programme, and how Capital helps them join the teams that bid.", body=pagehead(
+    "The Early Market Engagement Playbook: what it means for UK suppliers",
+    "On 8 December 2026 the Ministry of Defence published the Defence Early Market Engagement Playbook. It explains how Defence will talk to industry about a military problem before it sets a requirement or launches a competition, so that companies of every size, including SMEs and firms new to defence, can help shape Defence's early decisions on capability. It was written with industry, through the Defence Industrial Joint Council and ADS, the trade association.",
+    ["Early Market Engagement Playbook"],
+    f'<div class="actions"><a class="btn btn-brass" href="{EME_URL}">Read the playbook on GOV.UK</a><a class="btn btn-ghost" href="uk-offset-policy.html">The UK Offset Policy in brief</a></div>') + f"""
+<section class="section" aria-labelledby="why-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="why-title">Why it matters</h2></div>
+  <div class="prose">
+    <p>Early engagement is not new, but the playbook admits Defence has not applied it consistently. It now makes early engagement a planned step in how the Ministry of Defence develops capability, with one set of rules for everyone: the same information and the same opportunity. Its motto is &ldquo;Engage Early. Prepare Better. Deliver Faster.&rdquo;</p>
+    <p>It also delivers a promise made in the 2025 Defence Industrial Strategy: a Coordinating Authority for Early Market Engagement (CA EME), now set up in National Armaments, to coordinate engagement, set best practice and give industry earlier sight of what Defence needs. The playbook says Defence must reach all of industry, including SMEs and new entrants, and lower the barriers that stop them engaging early.</p>
+  </div>
+</div></section>
+
+<section class="section stone" aria-labelledby="how-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="how-title">How it works</h2><p class="sub">Where early engagement sits in the Ministry of Defence's process for developing capability.</p></div>
+  <div>
+    <ul class="facts">
+      <li><b>It starts with a problem</b><span>A capability gap or idea is raised as a Problem Statement, usually by Military Strategic Headquarters. The playbook calls the refining of that statement &ldquo;the earliest and most impactful point for industry insight&rdquo;.</span></li>
+      <li><b>Options</b><span>Once National Armaments accepts the problem and gives it priority, an Options Development Team looks at possible approaches and talks to industry in a targeted way, coordinated by CA EME.</span></li>
+      <li><b>It stops at procurement</b><span>When a requirement or route to market starts to emerge, early engagement ends and Preliminary Market Engagement, which the Procurement Act 2023 regulates, takes over.</span></li>
+      <li><b>Other routes</b><span>Industry days run by the Front Line Commands and Military Strategic Headquarters also count as early engagement. Smaller or urgent needs that follow the shorter change-request route are less likely to involve it.</span></li>
+      <li><b>Planned next</b><span>An Industry Guide, a guide for Ministry of Defence staff, and a published forecast of industry engagement events. The full service is to be rolled out across 2026, 2027 and beyond.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section" aria-labelledby="rules-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="rules-title">The ground rules</h2></div>
+  <div>
+    <ul class="facts">
+      <li><b>No advantage</b><span>Taking part gives no advantage in any later competition. It does not commit the Ministry of Defence to buy, or a company to supply.</span></li>
+      <li><b>Fair access</b><span>Everyone gets the same information. Where places are limited, participants are chosen against clear criteria, and summaries without sensitive content are shared beyond the room, so anything you say that is not sensitive may reach the rest of industry.</span></li>
+      <li><b>Security</b><span>Meetings are held at the lowest classification that still allows a useful conversation. Some run up to SECRET and may need security clearances or a cleared environment.</span></li>
+      <li><b>Intellectual property</b><span>Whether to share it is always the owner's decision. CA EME may use legal tools that set confidentiality, IP and data-handling terms in advance.</span></li>
+      <li><b>What Defence asks</b><span>Explore the problem rather than pitch a product, give your expertise without expecting an immediate return, and say plainly what will not work. The playbook values firms that show an approach is unaffordable or undeliverable as much as those that bring a solution.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section stone" aria-labelledby="join-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="join-title">How to take part</h2></div>
+  <div class="prose">
+    <p>The playbook names four routes in today:</p>
+    <ul>
+      <li>The Defence Industrial Joint Council and its Communications Forum</li>
+      <li>The Defence Office for Small Business Growth, for SMEs</li>
+      <li>Trade associations, which help find and nominate participants</li>
+      <li>The Coordinating Authority itself, by email to <a href="mailto:{EME_MAILBOX}">{EME_MAILBOX}</a></li>
+    </ul>
+    <p>It accepts that no invitation list is ever complete. If you think your company should have been in the room, it asks you to say so.</p>
+  </div>
+</div></section>
+
+<section class="section" aria-labelledby="off-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="off-title">What it means for offset</h2></div>
+  <div class="prose">
+    <p>The playbook does not mention offset. But it says Defence Reform brings &ldquo;Innovation and International&rdquo; into early engagement, so capability decisions weigh export potential, the use of UK intellectual property and supply-chain resilience, not only military effectiveness. And because early engagement comes before any requirement, it is where many future large purchases first take shape, including some the UK Offset Policy will apply to. That raises questions for overseas suppliers and UK companies:</p>
+    <ul>
+      <li>Will overseas suppliers take part in early engagement, and on what terms? The playbook does not say.</li>
+      <li>Could early sight of a Problem Statement help overseas suppliers and UK companies form partnerships sooner, well before any competition?</li>
+      <li>How will the weight early engagement gives to UK intellectual property and supply-chain resilience sit alongside the value the Offset Authority gives to offset projects?</li>
+    </ul>
+    <div class="note"><b>A plain-English summary, not legal advice.</b> The <a href="{EME_URL}">playbook</a> and the Ministry of Defence's <a href="{EME_NEWS_URL}">news story</a> on GOV.UK are the authority. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</div>
+  </div>
+</div></section>
+
+<section class="section stone" aria-labelledby="fit-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="fit-title">Where UK suppliers fit</h2><p class="sub">Say the Army needs a new armoured vehicle.</p></div>
+  <div class="prose">
+    <ol>
+      <li>The Army identifies a gap, and the Ministry of Defence writes it up as a problem statement. It then talks to industry: first through early engagement, then through formal market engagement, and finally through a tender.</li>
+      <li>A UK automotive company will rarely bid for the vehicle itself. A handful of large vehicle makers will, and some of them will be overseas companies.</li>
+      <li>Each bidder builds a team of suppliers. The team is usually settled before the tender is published, because a credible bid has to show its UK partners, prices and UK work.</li>
+      <li>Once the tender is out, the teams are mostly closed.</li>
+    </ol>
+    <p>So the time for a UK supplier to act is the early stage, while the problem is still being shaped and the bidders are still choosing their partners.</p>
+  </div>
+</div></section>
+
+<section class="section" aria-labelledby="aim-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="aim-title">What to aim for</h2></div>
+  <div>
+    <ul class="facts">
+      <li><b>With the Ministry of Defence</b><span>Room for UK suppliers in the requirement: UK manufacture, UK repair and support, open standards that let UK firms supply parts and upgrades, and access to the technical data needed for UK repair. Then every bidder needs UK partners. This fits the playbook, which says capability decisions now weigh UK intellectual property and supply-chain resilience.</span></li>
+      <li><b>With the bidders</b><span>Being known early as the answer to their UK requirement, in a role your company can actually deliver.</span></li>
+      <li><b>Not the specification</b><span>Bending the specification to suit your own product does not work. Summaries of what industry says are shared across the market, <a href="{PME_GUIDE_URL}">government guidance</a> says market engagement must not be used to tailor a procurement to one supplier, and under the <a href="{PA16_URL}">Procurement Act 2023</a> a supplier whose involvement gives it an unfair advantage that cannot be avoided must be excluded.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section stone" aria-labelledby="help-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="help-title">How Capital helps</h2><p class="sub">From the first problem statement to an agreement with a bidder.</p></div>
+  <div>
+    <ul class="facts">
+      <li><b>Read the programme</b><span>Where it stands in the Ministry of Defence's process, the likely timetable, which companies are likely to bid, and what UK content the Ministry of Defence is looking for.</span></li>
+      <li><b>Find your place</b><span>Whether you fit as a supplier of a complete system, of parts, or of repair and support, and which bidders to approach. Parts makers can often supply several bidders; suppliers of a complete system are often asked to work with one bidder only, so the choice matters.</span></li>
+      <li><b>Prepare your input</b><span>A short, candid contribution to early engagement, and a clear view of what to share and what to protect.</span></li>
+      <li><b>Meet the bidders</b><span>Introductions to the people who choose UK partners, while their teams are forming, with a clear case for why your company answers their UK requirement.</span></li>
+      <li><b>Agree the terms</b><span>Support with the agreement to bid together: share of the work, exclusivity, prices and intellectual property, with specialist legal advice where needed.</span></li>
+      <li><b>Pass the checks</b><span>Getting ready for the bidders' checks: quality approvals, security clearances, cyber certification, and finance for extra capacity.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section" aria-labelledby="us-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="us-title">Why work with Capital</h2></div>
+  <div class="prose">
+    <p>Capital Services is the UK company of Stephen Lewis. For more than 25 years, in nearly 30 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
+    <ul>
+      <li><strong>Timing.</strong> Most smaller firms hear about a programme after the bidders' teams have formed. We help you act while the window is open.</li>
+      <li><strong>Relationships.</strong> We know how large defence companies choose their UK partners, and many of the people who make those choices.</li>
+      <li><strong>Policy knowledge.</strong> We know how the Ministry of Defence buys and how it judges UK content, so we can make your company valuable to a bidder.</li>
+      <li><strong>Fewer costly mistakes.</strong> Such as giving away intellectual property in an open session, signing exclusively with a bidder that loses, or promising more capacity than you have.</li>
+      <li><strong>A prize worth the effort.</strong> A place on a winning team can mean years of production and support work.</li>
+    </ul>
+  </div>
+</div></section>
+{band("Talk to Capital about your next programme", "Tell us which programme you are following and what your company makes, and we will arrange a first conversation. Offset advisory work is delivered through Constructive Edge. We reply within two working days.")}""")
+
 # ---------------------------------------------------------------- policy papers and official updates
 # These two pages mirror the UK National Offset Council's (nationaloffsetcouncil.uk/papers.html and /updates.html);
 # Stephen asked on 1 Dec 2026 for everything on the Council site to appear on this site too. Keep PAPERS in step
@@ -1063,6 +1191,7 @@ GOVUK = {
     "dis": "https://www.gov.uk/government/publications/defence-industrial-strategy-2025-making-defence-an-engine-for-growth",
     "dip": "https://www.gov.uk/government/publications/the-defence-investment-plan",
     "dfis": DFIS_URL,
+    "eme": EME_URL,
     "footprint": "https://www.gov.uk/government/publications/uk-defence-footprint-2026-rearm-the-country-reindustrialise-our-communities",
     "lis": "https://www.gov.uk/government/publications/land-industrial-strategy",
     "nsbs": "https://www.gov.uk/government/publications/refresh-to-the-national-shipbuilding-strategy",
@@ -1088,6 +1217,9 @@ PAPERS = [
         ("The Defence Finance and Investment Strategy", "dfis", "Ministry of Defence", "1 December 2026",
          "How the Government will draw private finance and investment into UK defence, alongside public spending.",
          ("The Defence Finance and Investment Strategy in brief", "defence-finance-strategy.html")),
+        ("Defence Early Market Engagement Playbook", "eme", "Ministry of Defence", "8 December 2026",
+         "How Defence will involve industry in shaping capability problems before it sets requirements or launches competitions.",
+         ("The Early Market Engagement Playbook in brief", "early-market-engagement.html")),
         ("UK Defence Footprint 2026", "footprint", "Ministry of Defence", "27 October 2026",
          "The Ministry of Defence's report on its spending with UK industry and the jobs it supports.", None),
     ]),
@@ -1116,7 +1248,7 @@ def paper_list(items):
     </li>""")
     return '<ul class="alerts">' + "\n    ".join(rows) + "</ul>"
 
-PAGES["policy-papers.html"] = dict(title="Policy papers", current="uk-offset-policy.html", desc="Official documents for anyone working with UK offset: the UK Offset Policy, the Green Book, the Strategic Defence Review, the Defence Industrial Strategy, the Defence Investment Plan, the Defence Finance and Investment Strategy, and the land, sea, air and space strategies.", body=pagehead(
+PAGES["policy-papers.html"] = dict(title="Policy papers", current="uk-offset-policy.html", desc="Official documents for anyone working with UK offset: the UK Offset Policy, the Green Book, the Strategic Defence Review, the Defence Industrial Strategy, the Defence Investment Plan, the Defence Finance and Investment Strategy, the Early Market Engagement Playbook, and the land, sea, air and space strategies.", body=pagehead(
     "Policy papers",
     "Official documents for anyone working with UK offset. Each title links to the document on GOV.UK, which holds the current version.",
     ["Policy papers"]) + "".join(f"""
