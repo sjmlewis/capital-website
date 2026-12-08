@@ -847,7 +847,7 @@ PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnersh
   <div class="wrap">
     <div>
       <h1 id="hero-title">UK defence partnerships, procurement and finance</h1>
-      <p class="lede">Capital Services is the UK company of Stephen Lewis. For more than 25 years, in nearly 30 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
+      <p class="lede">Capital Services is the UK company of Stephen Lewis. For more than 25 years, in more than 40 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
       <div class="actions">
         <a class="btn btn-brass" href="contact.html">Talk to Capital</a>
         <a class="btn btn-ghost" href="services.html">Our services</a>
@@ -955,7 +955,7 @@ PAGES["services.html"] = dict(title="Services", desc="Capital Services helps ove
 <section class="section stone" aria-labelledby="why-title"><div class="wrap two">
   <div><span class="kicker" aria-hidden="true"></span><h2 id="why-title">Why Capital</h2></div>
   <div class="prose">
-    <p>Capital Services is the UK company of Stephen Lewis. For more than 25 years, in nearly 30 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
+    <p>Capital Services is the UK company of Stephen Lewis. For more than 25 years, in more than 40 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
     <p><a href="about.html">About Capital</a> &nbsp;·&nbsp; <a href="compliance.html">Compliance and ethics</a></p>
   </div>
 </div></section>
@@ -1244,7 +1244,7 @@ PAGES["early-market-engagement.html"] = dict(title="The Early Market Engagement 
 <section class="section" aria-labelledby="us-title"><div class="wrap two">
   <div><span class="kicker" aria-hidden="true"></span><h2 id="us-title">Why work with Capital</h2></div>
   <div class="prose">
-    <p>Capital Services is the UK company of Stephen Lewis. For more than 25 years, in nearly 30 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
+    <p>Capital Services is the UK company of Stephen Lewis. For more than 25 years, in more than 40 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
     <ul>
       <li><strong>Timing.</strong> Most smaller firms hear about a programme after the bidders' teams have formed. We help you act while the window is open.</li>
       <li><strong>Relationships.</strong> We know how large defence companies choose their UK partners, and many of the people who make those choices.</li>
@@ -1405,7 +1405,7 @@ PAGES["industrial-participation.html"] = dict(title="UK offset and industrial pa
   <div><span class="kicker" aria-hidden="true"></span><h2 id="help-title">What Capital does</h2></div>
   <div class="prose">
     <p>Capital helps overseas suppliers and UK companies build partnerships, work with the Ministry of Defence's procurement process, shape bids and contracts, and arrange finance. This site also offers a free <a href="uk-offset-policy.html">plain-English summary of the UK Offset Policy</a> and a weekly <a href="offset-alerts.html">defence sales round-up</a>.</p>
-    <p>Capital's founder has worked on offset and industrial participation programmes for more than 25 years, across Europe, the Middle East, Asia, Africa and the Americas. <a href="about.html">About Capital</a></p>
+    <p>Capital's founder has worked on offset and industrial participation programmes for more than 25 years, across Europe, the Middle East, Asia, Africa, the Americas and Australia. <a href="about.html">About Capital</a></p>
     <p>Offset advisory work is delivered through <a href="advisory.html">Constructive Edge</a>, in which Capital is an equal partner.</p>
   </div>
 </div></section>
@@ -1688,7 +1688,7 @@ PAGES["training.html"] = dict(title="Industrial participation course", desc="Str
 <section class="section" aria-labelledby="lead-title"><div class="wrap two">
   <div><span class="kicker" aria-hidden="true"></span><h2 id="lead-title">Course leader</h2></div>
   <div class="prose">
-    <p>The course is led by Stephen Lewis, who founded Capital in 2013. He has more than 25 years' experience in offset, industrial participation and cross-border trade finance, on programmes in nearly 30 countries across Europe, the Middle East, Asia, Africa and the Americas.</p>
+    <p>The course is led by Stephen Lewis, who founded Capital in 2013. He has more than 25 years' experience in offset, industrial participation and cross-border trade finance, on programmes in more than 40 countries across Europe, the Middle East, Asia, Africa, the Americas and Australia.</p>
     <p>The teaching draws on that front-line experience rather than academic theory. Every module includes examples from his own programmes, from technology transfer in Taiwan to steel exports credited under offset contracts in South Korea. <a href="about.html">About Capital</a></p>
   </div>
 </div></section>
@@ -1758,9 +1758,10 @@ PAGES["offset-alerts.html"] = dict(title="Defence sales alerts", desc="A weekly 
 </div></section>
 {band("Bidding into one of these programmes?", "Offset advisory work is delivered through Constructive Edge, in which Capital is an equal partner.", "About Constructive Edge", "advisory.html")}""")
 
-COUNTRIES = ["Belgium","Brazil","Bulgaria","Canada","Denmark","Egypt","Estonia","Finland","India","Italy","Kuwait","Lithuania","Malaysia","Netherlands","Norway","Oman","Poland","Portugal","Romania","Saudi Arabia","Slovenia","South Africa","South Korea","Spain","Switzerland","Taiwan","Thailand","Turkey","United Arab Emirates"]
+# Countries worked in: Stephen's list of 8 Dec 2026 plus Belgium, the Netherlands and South Korea (42 in all)
+COUNTRIES = ["Australia","Austria","Belgium","Brazil","Bulgaria","Canada","Chile","Colombia","Croatia","Czech Republic","Denmark","Egypt","Estonia","Finland","Greece","India","Indonesia","Italy","Kuwait","Latvia","Lithuania","Luxembourg","Malaysia","Netherlands","Norway","Oman","Philippines","Poland","Portugal","Romania","Saudi Arabia","Slovakia","Slovenia","South Africa","South Korea","Spain","Switzerland","Taiwan","Thailand","Turkey","United Arab Emirates","United Kingdom"]
 
-PAGES["about.html"] = dict(title="About Capital", desc="Capital Services was founded in 2013 by Stephen Lewis. More than 25 years of offset and industrial participation experience across Europe, the Middle East, Asia, Africa and the Americas.", body=pagehead(
+PAGES["about.html"] = dict(title="About Capital", desc="Capital Services was founded in 2013 by Stephen Lewis. More than 25 years of offset and industrial participation experience across Europe, the Middle East, Asia, Africa, the Americas and Australia.", body=pagehead(
     "About Capital Services",
     "Capital Services was founded in 2013 by Stephen Lewis. It builds partnerships between overseas defence suppliers and UK companies, advises on Ministry of Defence procurement, bids, contracts and finance, and helps UK companies win places on new defence programmes.",
     ["About"]) + f"""
