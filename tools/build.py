@@ -601,11 +601,13 @@ JS = r"""
 """
 
 # ---------------------------------------------------------------- navigation
+# Menu in order of earning power (8 Dec 2026): paid services first, then the course, then free guidance.
 NAV = [
-    ("uk-offset-policy.html", "UK Offset Policy"),
+    ("services.html", "Services"),
     ("early-market-engagement.html", "For UK suppliers"),
-    ("offset-alerts.html", "Defence sales alerts"),
+    ("uk-offset-policy.html", "UK Offset Policy"),
     ("training.html", "Training"),
+    ("offset-alerts.html", "Defence sales alerts"),
     ("about.html", "About"),
 ]
 
@@ -634,7 +636,7 @@ FOOTER = f"""
     </div>
     <div><h4>Guidance and alerts</h4><ul><li><a href="uk-offset-policy.html">UK Offset Policy</a></li><li><a href="industrial-participation.html">About UK offset</a></li><li><a href="defence-finance-strategy.html">Defence Finance and Investment Strategy</a></li><li><a href="early-market-engagement.html">Early Market Engagement Playbook</a></li><li><a href="policy-papers.html">Policy papers</a></li><li><a href="official-updates.html">Official updates</a></li><li><a href="offset-alerts.html">Defence sales alerts</a></li></ul></div>
     <div><h4>Course</h4><ul><li><a href="training.html">Industrial participation course</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="about.html">About Capital Services</a></li><li><a href="advisory.html">Offset advisory (Constructive Edge)</a></li><li><a href="compliance.html">Compliance and ethics</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="services.html">Services</a></li><li><a href="about.html">About Capital Services</a></li><li><a href="advisory.html">Offset advisory (Constructive Edge)</a></li><li><a href="compliance.html">Compliance and ethics</a></li><li><a href="contact.html">Contact</a></li></ul></div>
   </div>
   <div class="legal"><div class="wrap">
     <span>Capital Services is a trading name of Capital Offset Services Limited, registered in England and Wales, company number 08803140.</span>
@@ -643,7 +645,7 @@ FOOTER = f"""
 </footer>"""
 
 def band(title="Talk to Capital",
-         text="Get in touch about a UK partnership, a Ministry of Defence procurement, a bid or contract, or finance. Offset advisory work is delivered through Constructive Edge. We reply within two working days.",
+         text="Get in touch about a UK partnership, a Ministry of Defence procurement, a bid or contract, a new programme you want to join, or finance. Offset advisory work is delivered through Constructive Edge. We reply within two working days.",
          label="Contact us", href="contact.html"):
     return f"""
 <section class="band" aria-labelledby="cta-title"><div class="wrap">
@@ -837,16 +839,18 @@ HOME_ALERTS = f"""
 # ---------------------------------------------------------------- pages
 PAGES = {}
 
-PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnerships between overseas defence suppliers and UK companies, and advises on Ministry of Defence procurement, bids, contracts and finance.", body=f"""{HOME_NOTICE}{HOME_WIRE}
+# Home page order (8 Dec 2026, Stephen: "a hierarchy of visibility" so visits turn into paid work):
+# hero with Talk to Capital, then services, then the paid course, then the free guides and alerts.
+PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnerships between overseas defence suppliers and UK companies, advises on Ministry of Defence procurement, bids, contracts and finance, and helps UK companies win places on new defence programmes.", body=f"""{HOME_NOTICE}{HOME_WIRE}
 <section class="hero" aria-labelledby="hero-title">
   <canvas id="drawing" aria-hidden="true"></canvas>
   <div class="wrap">
     <div>
-      <h1 id="hero-title">Prepare for the UK Offset Policy</h1>
+      <h1 id="hero-title">UK defence partnerships, procurement and finance</h1>
       <p class="lede">Capital Services is the UK company of Stephen Lewis. For more than 25 years, in nearly 30 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
       <div class="actions">
-        <a class="btn btn-brass" href="uk-offset-policy.html">Read the policy summary</a>
-        <a class="btn btn-ghost" href="#offers-title">What Capital does</a>
+        <a class="btn btn-brass" href="contact.html">Talk to Capital</a>
+        <a class="btn btn-ghost" href="services.html">Our services</a>
       </div>
       <p class="audience">For overseas defence suppliers, their UK subsidiaries and UK companies</p>
     </div>
@@ -863,24 +867,36 @@ PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnersh
   </div>
 </section>
 
-<section class="section" aria-labelledby="challenge-title"><div class="wrap two">
-  <div><span class="kicker" aria-hidden="true"></span><h2 id="challenge-title">The challenge</h2></div>
-  <div class="prose">
-    <p>The UK expects overseas suppliers to invest in its defence industry. Meeting that expectation means finding UK companies that can genuinely make your parts, develop your technology or support your programme, and finding them early.</p>
-    <p>The UK Offset Policy, published on 30 October 2026, sets the rules: Ministry of Defence purchases of £50 million or more, an obligation normally equal to the contract value, and written approval for every project before it starts.</p>
-    <p><a href="industrial-participation.html">About UK offset</a></p>
+<section class="section" aria-labelledby="offers-title"><div class="wrap">
+  <span class="kicker" aria-hidden="true"></span><h2 class="h2" id="offers-title">What Capital does</h2>
+  <div class="cols two-up">
+    <div class="col"><h3>For overseas defence suppliers</h3><p>Meeting what the UK asks of you on a defence sale.</p>
+      <ul class="dlist">
+        <li>Offset advisory, delivered through <a href="advisory.html">Constructive Edge</a></li>
+        <li>UK supply chain and partnerships</li>
+        <li>Ministry of Defence and procurement</li>
+        <li>Bids and contracts</li>
+      </ul>
+      <p><a href="services.html#overseas">Services for overseas suppliers</a></p></div>
+    <div class="col"><h3>For UK companies</h3><p>Winning a place on the teams that bid for new defence programmes.</p>
+      <ul class="dlist">
+        <li>Getting involved early</li>
+        <li>Bid alignment</li>
+        <li>Capability documents for primes</li>
+        <li>Selling to the Ministry of Defence</li>
+        <li>Finance for growth</li>
+      </ul>
+      <p><a href="services.html#uk-companies">Services for UK companies</a></p></div>
   </div>
+  <div class="actions" style="margin-top:32px"><a class="btn btn-brass" href="contact.html">Talk to Capital</a><a class="btn btn-outline" href="services.html">All services</a></div>
 </div></section>
 
-<section class="section stone" aria-labelledby="offers-title"><div class="wrap">
-  <span class="kicker" aria-hidden="true"></span><h2 class="h2" id="offers-title">What Capital does</h2>
-  <div class="cols four-up">
-    <div class="col"><h3>UK industrial partnerships</h3><p>Finding and building lasting partnerships between overseas suppliers and UK companies, especially smaller ones.</p></div>
-    <div class="col"><h3>Ministry of Defence and procurement</h3><p>How the Ministry of Defence buys, and what the UK Offset Policy asks of suppliers.</p></div>
-    <div class="col"><h3>Bids and contracts</h3><p>The industrial side of bids, and the contracts and partnership agreements behind them.</p></div>
-    <div class="col"><h3>Finance for partnerships</h3><p>Structured export finance and payment arrangements that help smaller UK companies take on new work.</p></div>
+<section class="section stone" aria-labelledby="more-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="more-title">Industrial participation course</h2></div>
+  <div class="prose">
+    <p>A practitioner's masterclass for people new to industrial participation and offset: eight modules, a UK elective and a live negotiation simulation, online over nine weeks or in-house over three days.</p>
+    <p><a href="training.html">See the course outline</a></p>
   </div>
-  <p class="sub" style="margin-top:28px">Offset advisory work is delivered through <a href="advisory.html">Constructive Edge</a>, in which Capital is an equal partner.</p>
 </div></section>
 
 <section class="section" aria-labelledby="free-title"><div class="wrap">
@@ -893,15 +909,57 @@ PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnersh
 </div></section>
 
 {HOME_ALERTS}
+{band()}""")
 
-<section class="section stone" aria-labelledby="more-title"><div class="wrap two">
-  <div><span class="kicker" aria-hidden="true"></span><h2 id="more-title">Industrial participation course</h2></div>
+# ---------------------------------------------------------------- services (8 Dec 2026)
+# The money page: what Capital sells, by audience. Offset advisory stays with Constructive Edge, as on the
+# Offset advisory page; everything else is Capital's own work.
+PAGES["services.html"] = dict(title="Services", desc="Capital Services helps overseas defence suppliers meet the UK's requirements and helps UK companies win places on new defence programmes: UK supply chain and partnerships, Ministry of Defence procurement, bids, early engagement, capability documents for primes and finance.", body=pagehead(
+    "Services",
+    "Capital helps overseas defence suppliers meet what the UK asks of them, and helps UK companies win places on the teams that bid for new defence programmes.",
+    ["Services"],
+    '<div class="actions"><a class="btn btn-brass" href="contact.html">Talk to Capital</a><a class="btn btn-ghost" href="early-market-engagement.html">Guide for UK suppliers</a></div>') + f"""
+<section class="section" id="overseas" aria-labelledby="ov-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="ov-title">For overseas defence suppliers</h2><p class="sub">The UK expects overseas suppliers to invest in its defence industry. Meeting that expectation means finding UK companies that can genuinely make your parts, develop your technology or support your programme, and finding them early.</p></div>
+  <div>
+    <ul class="facts">
+      <li><b>Offset advisory</b><span>Planning and delivering offset obligations, in the UK and in other countries. Delivered through <a href="advisory.html">Constructive Edge</a>, in which Capital is an equal partner.</span></li>
+      <li><b>UK supply chain and partnerships</b><span>Finding and building lasting partnerships between overseas suppliers and UK companies, especially smaller ones, for manufacturing, technology development and support.</span></li>
+      <li><b>Ministry of Defence and procurement</b><span>How the Ministry of Defence buys, what the <a href="uk-offset-policy.html">UK Offset Policy</a> asks of suppliers, and how UK content is judged.</span></li>
+      <li><b>Bids and contracts</b><span>The industrial side of bids, and the contracts and partnership agreements behind them.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section stone" id="uk-companies" aria-labelledby="uk-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="uk-title">For UK companies</h2><p class="sub">Large defence programmes are bid for by a handful of large companies, and each one builds its team of UK suppliers before the tender is published. Capital helps you get onto those teams.</p></div>
+  <div>
+    <ul class="facts">
+      <li><b>Getting involved early</b><span>Taking part in the Ministry of Defence's early market engagement while a programme is still being shaped, with a short, candid contribution and a clear view of what to share. <a href="early-market-engagement.html">Read the guide</a></span></li>
+      <li><b>Bid alignment</b><span>Finding your place on the teams that bid: which bidders to approach, in what role, and the agreement to bid together, covering share of the work, exclusivity, prices and intellectual property.</span></li>
+      <li><b>Capability documents for primes</b><span>The documents that show a large defence company you can deliver: a capability statement, quality approvals, security and cyber certification, capacity and track record, ready for its supplier checks.</span></li>
+      <li><b>Selling to the Ministry of Defence</b><span>How the Ministry of Defence buys, from finding the right opportunities to the rules of a tender under the Procurement Act 2023.</span></li>
+      <li><b>Finance for growth</b><span>Structured export finance and payment arrangements that help smaller UK companies take on new work.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section" aria-labelledby="tr-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="tr-title">Training</h2></div>
   <div class="prose">
-    <p>A practitioner's masterclass for people new to industrial participation and offset: eight modules, a UK elective and a live negotiation simulation, online over nine weeks or in-house over three days.</p>
+    <p>The industrial participation course is a practitioner's masterclass for people new to industrial participation and offset: eight modules, a UK elective and a live negotiation simulation, online over nine weeks or in-house over three days.</p>
     <p><a href="training.html">See the course outline</a></p>
   </div>
 </div></section>
-{band()}""")
+
+<section class="section stone" aria-labelledby="why-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="why-title">Why Capital</h2></div>
+  <div class="prose">
+    <p>Capital Services is the UK company of Stephen Lewis. For more than 25 years, in nearly 30 countries, he has built partnerships between overseas defence suppliers and UK companies, worked with the Ministry of Defence and procurement teams, and arranged the finance behind them.</p>
+    <p><a href="about.html">About Capital</a> &nbsp;·&nbsp; <a href="compliance.html">Compliance and ethics</a></p>
+  </div>
+</div></section>
+{band("Talk to Capital", "Tell us what you are working on, whether a programme, a bid or a partnership, and we will arrange a first conversation. Offset advisory work is delivered through Constructive Edge. We reply within two working days.")}""")
 
 PAGES["uk-offset-policy.html"] = dict(title="UK Offset Policy", desc="A plain-English summary of the Ministry of Defence's UK Offset Policy (UK offset and industrial participation), published on 30 October 2026: who it applies to, the GBP 50 million threshold, the 100% obligation, multipliers, credits and milestones.".replace("GBP ", "£"), body=pagehead(
     "The UK Offset Policy",
@@ -1355,14 +1413,14 @@ PAGES["industrial-participation.html"] = dict(title="UK offset and industrial pa
 
 PAGES["advisory.html"] = dict(title="Offset advisory", current="about.html", desc="Offset advisory work is delivered through Constructive Edge, a global advisory group in which Capital is an equal partner.", body=pagehead(
     "Offset advisory",
-    "Offset advisory work is delivered through Constructive Edge, a global advisory group in which Capital is an equal partner. Capital's other work, on UK partnerships, procurement, bids, contracts and finance, is carried out by Capital directly.",
+    "Offset advisory work is delivered through Constructive Edge, a global advisory group in which Capital is an equal partner. Capital's other work, on UK partnerships, procurement, bids, contracts, finance and helping UK companies join new programmes, is carried out by Capital directly.",
     [("about.html", "About"), "Offset advisory"]) + f"""
 <section class="section" aria-labelledby="ce-title"><div class="wrap two">
   <div><span class="kicker" aria-hidden="true"></span><h2 id="ce-title">Constructive Edge</h2></div>
   <div class="prose">
     <p>Constructive Edge is a global offset and industrial participation advisory group headquartered in Guelph, Ontario, near Toronto, Canada, with partners also based in the United States, Belgium, Australia and the UK. It supports industry programme and offset commitments worth billions of dollars for major aerospace and defence primes.</p>
     <p>For offset advisory work on an obligation or a programme, please contact Constructive Edge at <a href="https://www.constructive-edge.com">constructive-edge.com</a>.</p>
-    <div class="note" style="margin-top:28px;max-width:none"><b>What Capital does.</b> UK industrial partnerships, Ministry of Defence procurement, bids and contracts, and finance for partnerships. <a href="index.html#offers-title">More about Capital</a></div>
+    <div class="note" style="margin-top:28px;max-width:none"><b>What Capital does.</b> UK supply chain and partnerships, Ministry of Defence procurement, bids and contracts, finance, and helping UK companies join new programmes. <a href="services.html">Capital's services</a></div>
   </div>
 </div></section>
 {band()}""")
@@ -1704,7 +1762,7 @@ COUNTRIES = ["Belgium","Brazil","Bulgaria","Canada","Denmark","Egypt","Estonia",
 
 PAGES["about.html"] = dict(title="About Capital", desc="Capital Services was founded in 2013 by Stephen Lewis. More than 25 years of offset and industrial participation experience across Europe, the Middle East, Asia, Africa and the Americas.", body=pagehead(
     "About Capital Services",
-    "Capital Services was founded in 2013 by Stephen Lewis. It builds partnerships between overseas defence suppliers and UK companies, and advises on Ministry of Defence procurement, bids, contracts and finance.",
+    "Capital Services was founded in 2013 by Stephen Lewis. It builds partnerships between overseas defence suppliers and UK companies, advises on Ministry of Defence procurement, bids, contracts and finance, and helps UK companies win places on new defence programmes.",
     ["About"]) + f"""
 <section class="section" aria-labelledby="founder-title"><div class="wrap two">
   <div><span class="kicker" aria-hidden="true"></span><h2 id="founder-title">Founder</h2></div>
@@ -1777,7 +1835,7 @@ PAGES["compliance.html"] = dict(title="Compliance and ethics", desc="Capital's a
 
 PAGES["contact.html"] = dict(title="Contact", desc="Contact Capital Services by email or telephone. Based in London, United Kingdom.", body=pagehead(
     "Contact",
-    "Email or call about a UK partnership, a Ministry of Defence procurement, a bid or contract, finance or the course.",
+    "Email or call about a UK partnership, a Ministry of Defence procurement, a bid or contract, a new programme you want to join, finance or the course.",
     ["Contact"]) + f"""
 <section class="section" aria-labelledby="gt-title"><div class="wrap two">
   <div>
@@ -1833,7 +1891,7 @@ for old in ("uk-noc.html", "uk-icr.html", "roundtable.html"):
 # Pages withdrawn on 6 Nov 2026 (the UK Defence Partner Database is not open yet) forward visitors
 for old, target, label in (("platform.html", "index.html", "Capital Services home page"),
                            ("security.html", "index.html", "Capital Services home page"),
-                           ("uk-companies.html", "index.html", "Capital Services home page"),
+                           ("uk-companies.html", "services.html", "Capital Services: services"),
                            ("request-access.html", "contact.html", "Contact Capital Services")):
     canon = f"{DOMAIN}/" + ("" if target == "index.html" else target)
     with open(os.path.join(SITE, old), "w") as f:
