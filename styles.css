@@ -324,6 +324,15 @@ select.pick{display:block;width:100%;margin-top:8px;font:500 16px/1.4 var(--body
 .qmsg{margin-top:10px;font-size:17px;color:var(--ink-soft)}
 .qresult .actions{margin-top:22px}
 .qresult:focus{outline:none}
+/* New-page notice: a navy strip under the header on the home page, above the sales wire (added 8 Dec 2026 for the Early Market Engagement guide) */
+.notice{background:var(--navy);border-bottom:1px solid var(--navy-deep)}
+.notice a{display:block;text-decoration:none;color:var(--on-navy)}
+.notice .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;min-height:54px;padding-block:11px}
+.notice .label{font:600 12px/1.3 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--brass-light);white-space:nowrap;display:flex;align-items:center;gap:9px}
+.notice .label::before{content:"";width:7px;height:7px;background:var(--brass-light);transform:rotate(45deg)}
+.notice .text{font-size:16px;line-height:1.4;font-weight:500;color:var(--on-navy)}
+.notice .go{font-size:15px;font-weight:600;color:var(--brass-light);white-space:nowrap}
+.notice a:hover .text,.notice a:focus-visible .text{text-decoration:underline;text-decoration-color:var(--brass-light);text-underline-offset:3px}
 /* Offset wire: a thin strip under the header on the home page. One item at a time, fading to the next; pauses on hover; still with reduced motion */
 .wire{background:var(--stone);border-bottom:1px solid var(--rule)}
 .wire .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;min-height:46px;padding-block:7px}

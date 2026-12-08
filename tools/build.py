@@ -348,6 +348,15 @@ select.pick{display:block;width:100%;margin-top:8px;font:500 16px/1.4 var(--body
 .qmsg{margin-top:10px;font-size:17px;color:var(--ink-soft)}
 .qresult .actions{margin-top:22px}
 .qresult:focus{outline:none}
+/* New-page notice: a navy strip under the header on the home page, above the sales wire (added 8 Dec 2026 for the Early Market Engagement guide) */
+.notice{background:var(--navy);border-bottom:1px solid var(--navy-deep)}
+.notice a{display:block;text-decoration:none;color:var(--on-navy)}
+.notice .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;min-height:54px;padding-block:11px}
+.notice .label{font:600 12px/1.3 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--brass-light);white-space:nowrap;display:flex;align-items:center;gap:9px}
+.notice .label::before{content:"";width:7px;height:7px;background:var(--brass-light);transform:rotate(45deg)}
+.notice .text{font-size:16px;line-height:1.4;font-weight:500;color:var(--on-navy)}
+.notice .go{font-size:15px;font-weight:600;color:var(--brass-light);white-space:nowrap}
+.notice a:hover .text,.notice a:focus-visible .text{text-decoration:underline;text-decoration-color:var(--brass-light);text-underline-offset:3px}
 /* Offset wire: a thin strip under the header on the home page. One item at a time, fading to the next; pauses on hover; still with reduced motion */
 .wire{background:var(--stone);border-bottom:1px solid var(--rule)}
 .wire .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;min-height:46px;padding-block:7px}
@@ -594,6 +603,7 @@ JS = r"""
 # ---------------------------------------------------------------- navigation
 NAV = [
     ("uk-offset-policy.html", "UK Offset Policy"),
+    ("early-market-engagement.html", "For UK suppliers"),
     ("offset-alerts.html", "Defence sales alerts"),
     ("training.html", "Training"),
     ("about.html", "About"),
@@ -805,6 +815,14 @@ def wire(items):
 
 HOME_WIRE = wire(ALERTS[:WIRE_ITEMS])
 
+# Navy notice at the top of the home page for the Early Market Engagement guide (Stephen, 8 Dec 2026: "make it important, make it easy to find")
+HOME_NOTICE = """
+<div class="notice" aria-label="New on this site"><a href="early-market-engagement.html"><div class="wrap">
+  <span class="label">New for UK suppliers</span>
+  <span class="text">The Ministry of Defence's Early Market Engagement Playbook: what it means for UK suppliers</span>
+  <span class="go">Read the guide &rarr;</span>
+</div></a></div>"""
+
 HOME_ALERTS = f"""
 <section class="section" aria-labelledby="alerts-title"><div class="wrap">
   <div class="sechead">
@@ -819,7 +837,7 @@ HOME_ALERTS = f"""
 # ---------------------------------------------------------------- pages
 PAGES = {}
 
-PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnerships between overseas defence suppliers and UK companies, and advises on Ministry of Defence procurement, bids, contracts and finance.", body=f"""{HOME_WIRE}
+PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnerships between overseas defence suppliers and UK companies, and advises on Ministry of Defence procurement, bids, contracts and finance.", body=f"""{HOME_NOTICE}{HOME_WIRE}
 <section class="hero" aria-labelledby="hero-title">
   <canvas id="drawing" aria-hidden="true"></canvas>
   <div class="wrap">
@@ -867,7 +885,8 @@ PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnersh
 
 <section class="section" aria-labelledby="free-title"><div class="wrap">
   <span class="kicker" aria-hidden="true"></span><h2 class="h2" id="free-title">Free on this site</h2>
-  <div class="cols two-up">
+  <div class="cols">
+    <div class="col"><h3>The Early Market Engagement Playbook</h3><p>What the Ministry of Defence's new playbook means for UK suppliers, and how to get onto the teams that bid for new programmes.</p><p><a href="early-market-engagement.html">Read the guide</a></p></div>
     <div class="col"><h3>The UK Offset Policy in plain English</h3><p>A summary of the Ministry of Defence's UK Offset Policy and its link to HM Treasury's Green Book, and what they mean for overseas suppliers and UK companies.</p><p><a href="uk-offset-policy.html">UK Offset Policy</a></p></div>
     <div class="col"><h3>Defence sales round-up</h3><p>New defence sales and procurements around the world, summarised each week from public reports.</p><p><a href="offset-alerts.html">See the latest round-up</a></p></div>
   </div>
