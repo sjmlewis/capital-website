@@ -1,7 +1,44 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in the 'Website alerts: sources (private)' table of the Offset Opportunity Monitor's Programme Register (a Claude Doc). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-09",
+      "added": "2026-12-10",
+      "country": "Romania",
+      "title": "Romania to buy two Airbus air defence command centres for €158m through Germany",
+      "summary": "Romania's Parliament and Supreme Council of National Defence have approved buying two Airbus Defence and Space SAMOC surface-to-air missile operations centres, with a training subsystem, for about €158.3 million, with deliveries in 2028 and 2030. Germany's procurement office is to sign the contract on Romania's behalf under the European Sky Shield Initiative, and the purchase is funded through the EU's SAFE loans, so it is exempt from Romania's offset rules."
+    },
+    {
+      "date": "2026-12-07",
+      "added": "2026-12-10",
+      "country": "Peru",
+      "title": "Peru signs for a second batch of 12 F-16 Block 70 fighters from Lockheed Martin",
+      "summary": "The Peruvian Air Force and Lockheed Martin signed a contract on 7 December for a second batch of 12 F-16 Block 70 fighters, taking Peru's order to 24 aircraft. The package also includes a used KC-135R tanker and plants in Peru to make drones and drone engines; no value has been published."
+    },
+    {
+      "date": "2026-12-01",
+      "added": "2026-12-10",
+      "country": "Malaysia",
+      "title": "Malaysia awards Türkiye's Desan Shipyard a 94.5 m command ship for its Navy",
+      "summary": "Malaysia presented Desan Shipyard with a letter of award in Istanbul on 1 December to build a 94.5-metre Multi-Purpose Command Platform for the Royal Malaysian Navy, replacing the Tun Sharifah Rodziah sea base off Sabah. HAVELSAN and ASELSAN are to supply systems; no value or delivery date has been published."
+    },
+    {
+      "date": "2026-11-25",
+      "added": "2026-12-10",
+      "country": "Morocco",
+      "title": "Morocco names DIFAA, a new agency to build its defence industry, backed by about 22bn dirhams",
+      "summary": "At a ceremony in Rabat on 25 November, King Mohammed VI named the new Defense Industry Facilitation and Acceleration Agency (DIFAA), which is to use industrial offset, public procurement and other levers to grow local defence production, with nearly 22 billion dirhams of public funding. No offset rule or threshold has been published yet.",
+      "tag": "Rules"
+    },
+    {
+      "date": "2026-10-28",
+      "added": "2026-12-10",
+      "country": "Switzerland",
+      "title": "Switzerland adopts its first offset ordinance, in force from 1 January 2027",
+      "summary": "The Swiss Federal Council has adopted a new Ordinance on Offset Transactions, setting when suppliers can be required to make offset deals, how they are fulfilled and supervised, and the threshold value. It takes effect on 1 January 2027 and does not apply to offset agreements already concluded.",
+      "tag": "Rules"
+    },
     {
       "date": "2026-12-05",
       "added": "2026-12-07",
