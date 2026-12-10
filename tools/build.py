@@ -607,6 +607,7 @@ NAV = [
     ("early-market-engagement.html", "For UK suppliers"),
     ("uk-offset-policy.html", "UK Offset Policy"),
     ("training.html", "Training"),
+    ("policy-papers.html", "Policy papers"),
     ("offset-alerts.html", "Defence sales alerts"),
     ("about.html", "About"),
 ]
@@ -901,9 +902,10 @@ PAGES["index.html"] = dict(title="Home", desc="Capital Services builds partnersh
 
 <section class="section" aria-labelledby="free-title"><div class="wrap">
   <span class="kicker" aria-hidden="true"></span><h2 class="h2" id="free-title">Free on this site</h2>
-  <div class="cols">
+  <div class="cols two-up">
     <div class="col"><h3>The Early Market Engagement Playbook</h3><p>What the Ministry of Defence's new playbook means for UK suppliers, and how to get onto the teams that bid for new programmes.</p><p><a href="early-market-engagement.html">Read the guide</a></p></div>
     <div class="col"><h3>The UK Offset Policy in plain English</h3><p>A summary of the Ministry of Defence's UK Offset Policy and its link to HM Treasury's Green Book, and what they mean for overseas suppliers and UK companies.</p><p><a href="uk-offset-policy.html">UK Offset Policy</a></p></div>
+    <div class="col"><h3>Policy papers in brief</h3><p>Plain-English summaries of the main official papers on UK defence and offset, from the Strategic Defence Review to the Defence Investment Plan.</p><p><a href="policy-papers.html#summaries">See all the summaries</a></p></div>
     <div class="col"><h3>Defence sales round-up</h3><p>New defence sales and procurements around the world, summarised each week from public reports.</p><p><a href="offset-alerts.html">See the latest round-up</a></p></div>
   </div>
 </div></section>
@@ -1073,7 +1075,7 @@ PAGES["uk-offset-green-book.html"] = dict(title="UK offset and the Green Book", 
 # MOD press release for the Defence Investment Summit.
 DFIS_URL = "https://www.gov.uk/government/publications/the-defence-finance-and-investment-strategy"
 SUMMIT_URL = "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion"
-PAGES["defence-finance-strategy.html"] = dict(title="The Defence Finance and Investment Strategy", desc="A plain-English summary of the Defence Finance and Investment Strategy published by the Ministry of Defence on 1 December 2026 at the Defence Investment Summit: what it does, the £16 billion figure, and what it may mean for offset.", body=pagehead(
+PAGES["defence-finance-strategy.html"] = dict(title="The Defence Finance and Investment Strategy", current="policy-papers.html", desc="A plain-English summary of the Defence Finance and Investment Strategy published by the Ministry of Defence on 1 December 2026 at the Defence Investment Summit: what it does, the £16 billion figure, and what it may mean for offset.", body=pagehead(
     "The Defence Finance and Investment Strategy",
     "On 1 December 2026, at the first Defence Investment Summit in London, the Ministry of Defence published the Defence Finance and Investment Strategy. It sets out how the Government wants private money to flow into UK defence alongside public spending, and aims to turn the £298 billion Defence Investment Plan into &ldquo;a clearer investment offer for the market&rdquo;. It was shaped by the Defence Investors' Advisory Group and more than 150 people from finance, industry and government.",
     ["Defence Finance and Investment Strategy"],
@@ -1270,7 +1272,7 @@ SPEND_SOURCES = f"""<ul>
       <li><a href="{OFFSET_POLICY_URL}">UK Offset Policy</a>, Ministry of Defence (sections 2.1.3 and 2.1.5, on the threshold and on treaties and collaborative programmes)</li>
       <li><a href="{OFFSET_NEWS_URL}">Defence contracts to prioritise British jobs and skills</a>, the UK Offset Policy announcement</li>
     </ul>"""
-PAGES["uk-defence-spending.html"] = dict(title="How much UK defence money goes abroad", desc="UK defence spending in numbers: $110 billion and 2.56% of GDP in 2026, £40.4 billion spent with industry in 2025/26, and about 15% of it spent outside the UK, from three Ministry of Defence statistics releases.", body=pagehead(
+PAGES["uk-defence-spending.html"] = dict(title="How much UK defence money goes abroad", current="policy-papers.html", desc="UK defence spending in numbers: $110 billion and 2.56% of GDP in 2026, £40.4 billion spent with industry in 2025/26, and about 15% of it spent outside the UK, from three Ministry of Defence statistics releases.", body=pagehead(
     "How much UK defence money goes abroad",
     "Three Ministry of Defence statistics releases, published between September and December 2026, show how much the UK spends on defence, how much of it is spent with industry, and how much is spent outside the UK.",
     ["UK defence spending"],
@@ -1555,7 +1557,7 @@ def summary_cap(s):
 
 
 for _s in SUMMARIES:
-    PAGES[_s["slug"]] = dict(title=_s["h1"], desc=_s["desc"], body=summary_cap(_s))
+    PAGES[_s["slug"]] = dict(title=_s["h1"], current="policy-papers.html", desc=_s["desc"], body=summary_cap(_s))
 
 
 PAPERS = [
@@ -1611,10 +1613,23 @@ def paper_list(items):
     </li>""")
     return '<ul class="alerts">' + "\n    ".join(rows) + "</ul>"
 
-PAGES["policy-papers.html"] = dict(title="Policy papers", current="uk-offset-policy.html", desc="Official documents for anyone working with UK offset: the UK Offset Policy, the Green Book, the Strategic Defence Review, the Defence Industrial Strategy, the Defence Investment Plan, the Defence Finance and Investment Strategy, the Early Market Engagement Playbook, and the land, sea, air and space strategies.", body=pagehead(
+def summary_cards():
+    cards = []
+    for _name, items in PAPERS:
+        for title, key, by, when_text, text, also in items:
+            if also:
+                cards.append(f'<div class="col"><h3>{also[0]}</h3><p>{html.escape(text)}</p><p><a href="{also[1]}">Read the summary</a></p></div>')
+    return f"""
+<section class="section" id="summaries" aria-labelledby="sum-title"><div class="wrap">
+  <span class="kicker" aria-hidden="true"></span><h2 class="h2" id="sum-title">Our plain&#8209;English summaries</h2>
+  <p class="sub">Short guides to the main official papers: what each says, why it matters and what it may mean for offset.</p>
+  <div class="cols">{"".join(cards)}</div>
+</div></section>"""
+
+PAGES["policy-papers.html"] = dict(title="Policy papers", current="policy-papers.html", desc="Plain-English summaries of the main official papers on UK defence and offset, with links to the documents on GOV.UK. Covers the UK Offset Policy, the Green Book, the Strategic Defence Review, the Defence Industrial Strategy, the Defence Investment Plan, the Defence Finance and Investment Strategy, the Early Market Engagement Playbook, and the land, sea, air and space strategies.", body=pagehead(
     "Policy papers",
-    "Official documents for anyone working with UK offset. Each title links to the document on GOV.UK, which holds the current version.",
-    ["Policy papers"]) + "".join(f"""
+    "Plain-English summaries of the main official papers on UK defence and offset, and the full list of documents. Each title links to the document on GOV.UK, which holds the current version.",
+    ["Policy papers"], '<div class="actions"><a class="btn btn-brass" href="#summaries">Read the summaries</a></div>') + summary_cards() + "".join(f"""
 <section class="section{' stone' if i % 2 else ''}" aria-labelledby="pp{i}-title"><div class="wrap two">
   <div><span class="kicker" aria-hidden="true"></span><h2 id="pp{i}-title">{name}</h2></div>
   <div>{paper_list(items)}{'<div class="note" style="margin-top:28px">The land, sea, air and space strategies were published before the 2025 Strategic Defence Review and the Defence Industrial Strategy, which now set the overall direction.</div>' if i == len(PAPERS) - 1 else ''}</div>
