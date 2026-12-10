@@ -1357,6 +1357,207 @@ GOVUK = {
     "cas": "https://www.gov.uk/government/publications/combat-air-strategy-an-ambitious-vision-for-the-future",
     "dss": "https://www.gov.uk/government/publications/defence-space-strategy-operationalising-the-space-domain",
 }
+# ---------------------------------------------------- Summaries of the remaining policy papers
+# Drafted 10 Dec 2026 for Stephen's approval. Plain-English summaries of eight documents on GOV.UK, each checked
+# against the document's own text (the two- and four-page summaries where the MOD published them). The same wording
+# appears on the other site: build_noc.py (UK National Offset Council) and build.py (Capital Services).
+# Placeholders: {offset} becomes "Offset" on UK-NOC and "offset" on Capital; {ask} introduces the questions.
+SUMMARIES = [
+    dict(key="sdr", slug="strategic-defence-review.html", related=[('defence-industrial-strategy.html', 'The Defence Industrial Strategy 2025 in brief'), ('defence-investment-plan.html', 'The Defence Investment Plan in brief')], h1="The Strategic Defence Review 2025 in brief",
+         crumb="Strategic Defence Review 2025", read="Read the review on GOV.UK", doc="review",
+         desc="A plain-English summary of the Strategic Defence Review 2025, published on 2 June 2025: the five big shifts, the key commitments, and what it may mean for offset.",
+         lede="On 2 June 2025 the Government published the Strategic Defence Review 2025, Making Britain Safer: secure at home, strong abroad. It is a root-and-branch review of UK Defence, led by Lord Robertson of Port Ellen, General Sir Richard Barrons and Dr Fiona Hill. The Government accepted all 62 of its recommendations.",
+         why=["The review says the threats the UK faces are more serious and less predictable than at any time since the end of the Cold War. Its answer is a move to warfighting readiness, to deter threats and strengthen security in the Euro-Atlantic.",
+              "It sets the direction for the papers that followed. In February 2025 the Prime Minister announced defence spending rising to 2.5% of GDP by 2027, and to 3% in the next Parliament when fiscal and economic conditions allow. The Defence Investment Plan of June 2026 sets out how the money will deliver the review's vision."],
+         points_title="The five big shifts", points_sub="How the review describes the change it wants.",
+         points=[("Warfighting readiness", "A more lethal &lsquo;integrated force&rsquo;, equipped for the future, and stronger defence of the UK at home."),
+                 ("Engine for growth", "Jobs and prosperity through a new partnership with industry, radical reform of procurement and backing for UK businesses."),
+                 ("NATO first", "Stepping up on European security by leading in NATO, with stronger nuclear forces, new technology and updated conventional capabilities."),
+                 ("Lessons from Ukraine", "Using drones, data and digital warfare to make the Armed Forces stronger and safer."),
+                 ("Whole of society", "Wider involvement in national resilience, and a renewed contract with those who serve.")],
+         more_title="Key commitments", more_intro="The review's headline announcements include:",
+         more=["Munitions: £6 billion this Parliament, including £1.5 billion for an &lsquo;always on&rsquo; pipeline and at least six new munitions and energetics factories in the UK, creating more than 1,000 jobs",
+               "Submarines: up to 12 conventionally armed, nuclear-powered attack submarines through the AUKUS programme",
+               "The sovereign warhead programme: £15 billion this Parliament, supporting more than 9,000 jobs",
+               "Up to 7,000 new long-range weapons, supporting around 800 jobs in the UK",
+               "Up to £1 billion of new funding for homeland air and missile defence, and up to £1 billion for a Digital Targeting Web in 2027",
+               "£400 million for UK Defence Innovation to invest in UK-based companies, and a new Defence Exports Office",
+               "At least £7 billion this Parliament for military accommodation, including more than £1.5 billion of new investment in family housing",
+               "An aim to increase full-time troops to at least 76,000 in the next Parliament"],
+         offset_intro="The review calls Defence an engine for growth. The Defence Industrial Strategy that followed committed to an {offset} policy, and the UK Offset Policy was published on 30 October 2026. {ask}",
+         questions=["Which of the review's large purchases, such as long-range weapons and air defence, will come from overseas suppliers and so may carry {offset} obligations?",
+                    "Programmes whose workshare is set by a treaty, such as AUKUS, normally sit outside {offset}. What does that leave in scope?",
+                    "How can UK companies, especially SMEs, win work in munitions, drones and the Digital Targeting Web?"]),
+
+    dict(key="dis", slug="defence-industrial-strategy.html", related=[('defence-investment-plan.html', 'The Defence Investment Plan in brief'), ('early-market-engagement.html', 'The Early Market Engagement Playbook')], h1="The Defence Industrial Strategy 2025 in brief",
+         crumb="Defence Industrial Strategy 2025", read="Read the strategy on GOV.UK", doc="strategy",
+         desc="A plain-English summary of the Defence Industrial Strategy 2025, published on 8 September 2025: what it does for places, skills, innovation, exports and procurement, and what it may mean for offset.",
+         lede="On 8 September 2025 the Ministry of Defence published the Defence Industrial Strategy 2025: Making Defence an Engine for Growth, the defence sector plan of the UK's Modern Industrial Strategy. Its vision is that people across the UK feel the benefit of rising defence spending, and that the UK has a more competitive, integrated, innovative and resilient defence sector.",
+         why=["The strategy turns the Strategic Defence Review's &lsquo;engine for growth&rsquo; into actions. The Defence Secretary summed it up as reforming procurement, innovating at wartime pace and growing the industrial base.",
+              "It is also where the Government first committed to an {offset} policy: when the UK buys from overseas suppliers, the British economy should be strengthened in return through new jobs and new technologies."],
+         points_title="What the strategy does", points_sub="The main measures, as the strategy sets them out.",
+         points=[("Places and skills", "£250 million of Defence Growth Deals, starting in Plymouth, South Yorkshire, Scotland, Wales and Northern Ireland; a £182 million skills package, including five Defence Technical Excellence Colleges; and about 24,000 apprentices a year supported by the MOD."),
+                 ("Backing UK-based businesses", "£28.8 billion of MOD spending with UK industry in 2023/24, about £420 per person; a target to increase MOD spending with SMEs by £2.5 billion by May 2028; and a UK {offset} regime, subject to consultation."),
+                 ("Innovation", "£400 million for UK Defence Innovation, a new organisation in the MOD; easier access to test and evaluation; and Dstl spending £413 million in a year with UK-based companies on 1,128 technology solutions."),
+                 ("A resilient industrial base", "£1.5 billion for UK munitions production, with &lsquo;always on&rsquo; production and six new energetics factories; a Defence Supply Chain Capability Programme; and stress testing and wargaming with industry."),
+                 ("Exports and partners", "A new Office of Defence Exports; UK Export Finance's overall capacity up £20 billion to £80 billion, and its direct lending up £3 billion to £13 billion; and new international partnerships."),
+                 ("Fixing procurement", "The Defence Investment Plan as a ten-year signal of intent, a five-year Acquisition Pipeline of planned procurements, and modernised procurement: market segmentation, digital acquisition and faster decisions.")],
+         offset_intro="The strategy says {offset} can open global supply chains to UK firms, boost the industrial base and create jobs, and points to Australia, Norway and the Republic of Korea. The UK Offset Policy was published on 30 October 2026. {ask}",
+         questions=["How will {offset} work alongside the SME target and the Defence Growth Deals, so that {offset} activity reaches smaller firms and the regions?",
+                    "Will the Acquisition Pipeline show early which purchases are likely to carry {offset} obligations?",
+                    "The strategy highlights how Australia balances building sovereign capability with keeping strategic partnerships. How should the UK strike that balance?"]),
+
+    dict(key="dip", slug="defence-investment-plan.html", related=[('strategic-defence-review.html', 'The Strategic Defence Review 2025 in brief'), ('defence-finance-strategy.html', 'The Defence Finance and Investment Strategy in brief')], h1="The Defence Investment Plan in brief",
+         crumb="Defence Investment Plan", read="Read the plan on GOV.UK", doc="plan",
+         desc="A plain-English summary of the Defence Investment Plan, published on 30 June 2026 and backed by £298 billion over four years: where the money goes, and what it may mean for offset.",
+         lede="On 30 June 2026 the Ministry of Defence published the Defence Investment Plan: Equipping our forces, defending our future. Backed by £298 billion over the next four years, it summarises the major investment choices the Government has made to deliver the 2025 Strategic Defence Review. It is not the whole defence budget, but it shows Parliament, the public and industry how the extra money is being spent.",
+         why=["For industry, it is a guide to what Defence plans to buy. The plan is built around three areas: transforming the Armed Forces, backing British jobs and businesses, and stepping up UK leadership in European security.",
+              "It expects the spending to create nearly 60,000 new jobs compared with 2023/24. It also repeats the commitment to an {offset} regime, so that when the UK buys from abroad, British jobs and benefits are created."],
+         points_title="Where the money goes", points_sub="Selected commitments, over the next four years unless stated.",
+         points=[("Autonomy", "Over £5 billion on autonomous systems, and a new Defence Uncrewed Systems Centre in Swindon."),
+                 ("Land", "Over £20 billion to multiply the Army's lethality ten times, including long-range missiles, armoured vehicles and autonomous systems."),
+                 ("Air", "Over £1.1 billion to upgrade Typhoon and keep it flying into the 2040s, more F-35s, £300 million for Collaborative Combat Aircraft, and £8.6 billion for GCAP."),
+                 ("Sea", "£1.3 billion for autonomous surface and sub-surface vessels and a future Common Combat Vessel, and £7.2 billion on a combined force of 13 Type 26 frigates with Norway, five Type 31 frigates and Fleet Solid Support ships."),
+                 ("Nuclear", "Over £20 billion more for the Defence Nuclear Enterprise than in the previous four years."),
+                 ("Munitions", "£11.1 billion on munitions and weapons, with at least six new energetics factories by 2030."),
+                 ("Joining up and protecting", "£1.8 billion for the Digital Targeting Web, £2.5 billion for cyber and electromagnetic capability, £790 million for integrated air and missile defence, and £330 million to protect critical underwater infrastructure."),
+                 ("Innovation and people", "£1.6 billion for UK Defence Innovation, three above-inflation pay rises, and £9 billion over ten years for military housing.")],
+         offset_intro="The Government has committed to spend 3% of GDP on defence in the next Parliament and, with NATO allies, 3.5% by 2035. {ask}",
+         questions=["Which of these purchases will come from overseas suppliers and pass the £50 million threshold at which {offset} normally applies?",
+                    "Collaborative programmes such as GCAP and F-35 are in the plan. Where workshare is set by a treaty or government-to-government arrangement, {offset} normally does not apply. How much does that leave in scope?",
+                    "Autonomy, munitions and air defence take much of the new money. How can UK suppliers position early for that work?"]),
+
+    dict(key="footprint", slug="uk-defence-footprint.html", related=[('defence-investment-plan.html', 'The Defence Investment Plan in brief'), ('uk-defence-spending.html', 'How much UK defence money goes abroad')], h1="UK Defence Footprint 2026 in brief",
+         crumb="UK Defence Footprint 2026", read="Read the report on GOV.UK", doc="report",
+         desc="A plain-English summary of UK Defence Footprint 2026, published on 27 October 2026: MOD spending with UK industry, jobs, skills and investment across the UK, and what it may mean for offset.",
+         lede="On 27 October 2026 the Ministry of Defence published UK Defence Footprint 2026: Rearm the country, reindustrialise our communities. It shows, nation by nation and region by region, where defence money is spent, the jobs it supports and the companies involved.",
+         why=["The report says economic growth is one of the MOD's three top priorities, alongside deterrence and opportunity. It is the Government's own account of how defence spending reaches each part of the UK, and a map of where defence suppliers already work.",
+              "It names the strengths of each area, from shipbuilding and marine engineering in Scotland to armoured vehicles and optics in Wales, missile systems in Northern Ireland, submarines in the North West, engines in the East Midlands and helicopters in the South West."],
+         points_title="The headline numbers", points_sub="UK figures from the report.",
+         points=[("Spending with UK industry", "£34.1 billion in 2025/26, up 3% on the year before: about £490 for each person in the UK."),
+                 ("Small and medium-sized firms", "£1.3 billion spent directly with SMEs, and more than 2,000 new contracts, over 500 of them directly with SMEs."),
+                 ("Jobs", "274,000 jobs in UK industry supported by MOD spending in 2024/25, up 10%, and more than 24,000 MOD apprenticeships."),
+                 ("People", "132,280 UK Regular Forces and 52,940 MOD civil servants in the UK, as at 1 April 2026.")],
+         more_title="What it highlights", more_intro="Alongside the regional pages, the report sets out:",
+         more=["Five Defence Growth Deals, now live, backed by £250 million over five years: Plymouth, South Yorkshire, Scotland, Wales and Northern Ireland",
+               "More than £20 billion more for the Defence Nuclear Enterprise from 2026/27 to 2029/30 than in the previous four years, with its workforce of over 47,000 expected to grow to about 65,000 by 2030",
+               "A £182 million skills package, with Defence Technical Excellence Colleges in Plymouth, Yeovil, Lincoln, Blackpool and Rotherham, one in Wales and up to two in Scotland",
+               "Defence opportunities for 40,000 young people a year by 2030, rising to 50,000 by 2035",
+               "UK Defence Innovation, with a ring-fenced £400 million a year, £1.6 billion by 2030",
+               "2025 expected to have been the best year for British defence exports since records began, including a £10 billion deal with Norway"],
+         offset_intro="The report counts UK benefit in spending, jobs and places. {ask}",
+         questions=["Could the regional pages help overseas suppliers find UK partners for {offset} work across the whole country?",
+                    "Will {offset} activity be reported alongside the MOD's own figures for UK spending and jobs?",
+                    "Could the Defence Growth Deals become focal points for {offset} investment?"]),
+
+    dict(key="lis", slug="land-industrial-strategy.html", related=[('strategic-defence-review.html', 'The Strategic Defence Review 2025 in brief'), ('defence-investment-plan.html', 'The Defence Investment Plan in brief')], h1="The Land Industrial Strategy in brief",
+         crumb="Land Industrial Strategy", read="Read the strategy on GOV.UK", doc="strategy",
+         desc="A plain-English summary of the Land Industrial Strategy, published in May 2022: how the Army, the MOD and industry will work together on land capability, and what it may mean for offset.",
+         lede="In May 2022 the Ministry of Defence published the Land Industrial Strategy. It sets out how the Army, the wider Ministry of Defence and industry will work together to get the most from investment in Army modernisation, in a way that also creates opportunity for UK industry and the economy. It was published before the 2025 Strategic Defence Review and Defence Industrial Strategy, which now set the overall direction.",
+         why=["The strategy explains why the UK land industry contracted and consolidated over many years: unstable priorities, a &lsquo;feast and famine&rsquo; cycle of investment, and a lack of transparency.",
+              "It focuses on specialised military equipment and services where the Army is the main customer and there are few suppliers. Capabilities shared with the other Services, such as complex weapons, are covered by other strategies."],
+         points_title="What the strategy does", points_sub="Its ways of working and early actions.",
+         points=[("A wider view of value", "Buying decisions that count operational independence and social value, through a Land Industrial Strategy Objectives Framework, with an ambition for future land procurements to contribute at least 20% to social value outcomes."),
+                 ("Steadier investment", "Longer-term investment and partnering, and better portfolio management, to end the boom-and-bust cycle and give industry the confidence to invest in technology and skills."),
+                 ("Design skills and IP", "Strategic partnerships that secure the design and systems engineering skills the Army needs for frequent upgrades, and co-investment with industry in new technology to secure critical UK skills and intellectual property."),
+                 ("Innovation", "More investment in research and experimentation, a new Experimentation and Trials Group to give industry access to users, and a technology pipeline into fielded equipment."),
+                 ("Transparency", "An overview of future land investment, to be developed into a longer-term plan shared with industry through a Land Enterprise Working Group."),
+                 ("International", "Early consideration of collaboration with allies on major projects, including UK workshare options, and a Land Capability Campaigns Office to win a bigger share of land exports.")],
+         offset_intro="The strategy already asks what the UK gets from international collaboration, from workshare to intellectual property. {ask}",
+         questions=["How will that sit alongside {offset} when land equipment is bought from overseas suppliers?",
+                    "Could {offset} help rebuild the UK land supply chain that the strategy says has contracted?",
+                    "How will social value commitments and {offset} credit fit together on the same contract?"]),
+
+    dict(key="nsbs", slug="national-shipbuilding-strategy.html", related=[('strategic-defence-review.html', 'The Strategic Defence Review 2025 in brief'), ('defence-investment-plan.html', 'The Defence Investment Plan in brief')], h1="The National Shipbuilding Strategy refresh in brief",
+         crumb="National Shipbuilding Strategy refresh", read="Read the strategy on GOV.UK", doc="strategy",
+         desc="A plain-English summary of the refreshed National Shipbuilding Strategy, published in March 2022: the 30-year pipeline, finance, green technology, exports and skills, and what it may mean for offset.",
+         lede="In March 2022 the Government published a refresh of the 2017 National Shipbuilding Strategy. It widens the strategy from naval ships to the whole UK shipbuilding enterprise: design, build, integration, testing, repair, refit and support of warships, commercial vessels, workboats and their systems. Submarines are not included. It was published before the 2025 Strategic Defence Review and Defence Industrial Strategy, which now set the overall direction.",
+         why=["The Government says shipbuilding supports 42,600 jobs across the country and adds £2.8 billion to the UK economy. The refresh promised over £4 billion of government investment in shipyards and suppliers and, for the first time, a 30-year pipeline of more than 150 new naval and civil vessels for the UK Government and the devolved administrations.",
+              "It points to the Type 31 contracts and to exports of the Type 26 design to Canada and Australia as early successes. Since then, the 2026 Defence Investment Plan has committed £7.2 billion to Type 26 frigates with Norway, Type 31 frigates and Fleet Solid Support ships."],
+         points_title="What the strategy does", points_sub="Its main measures.",
+         points=[("Organisation", "A National Shipbuilding Office to give a joined-up approach across government."),
+                 ("Demand signal", "The 30-year cross-government shipbuilding pipeline, and the policy objectives behind government ship procurement."),
+                 ("Finance", "A model for a Home Shipbuilding Credit Guarantee Scheme to level the playing field for orders placed in UK yards, alongside support from UK Export Finance."),
+                 ("Green technology", "£206 million to set up the UK Shipping Office for Reducing Emissions, to commercialise green shipping technology."),
+                 ("Exports", "A Maritime Capability Campaign Office in what was then the Department for International Trade, as the exports arm of the National Shipbuilding Office."),
+                 ("Skills", "A UK Shipbuilding Skills Taskforce reporting to the National Shipbuilding Office.")],
+         offset_intro="The refresh stresses that much of shipbuilding's value lies beyond the hull, in systems and the supply chain. {ask}",
+         questions=["Where overseas systems and sub-systems go into UK-built ships, could {offset} help bring that work to UK suppliers?",
+                    "Could the 30-year pipeline help overseas suppliers plan {offset} activity in the maritime sector?"]),
+
+    dict(key="cas", slug="combat-air-strategy.html", related=[('strategic-defence-review.html', 'The Strategic Defence Review 2025 in brief'), ('defence-investment-plan.html', 'The Defence Investment Plan in brief')], h1="The Combat Air Strategy in brief",
+         crumb="Combat Air Strategy", read="Read the strategy on GOV.UK", doc="strategy",
+         desc="A plain-English summary of the Combat Air Strategy, published in July 2018, which launched the programme to replace Typhoon, and what it may mean for offset.",
+         lede="In July 2018 the Ministry of Defence published the Combat Air Strategy: An ambitious vision for the future. It set out how the UK would keep the ability to choose how it meets future combat air needs, and launched the programme to deliver a successor to Typhoon. It was published before the 2025 Strategic Defence Review and Defence Industrial Strategy, which now set the overall direction.",
+         why=["The strategy described a sector with annual turnover of over £6 billion, directly supporting over 18,000 jobs and more than 2,000 companies across the UK. It argued that a strong national combat air sector gives the UK choice in how it provides capability, without relying on others.",
+              "The programme it launched to replace Typhoon is now GCAP, under which Italy, Japan and the UK will develop a sixth-generation aircraft. The 2026 Defence Investment Plan commits £8.6 billion to it."],
+         points_title="What the strategy does", points_sub="Its main commitments.",
+         points=[("Today's fleet", "Typhoon and F-35 at the core for decades, with Typhoon continuously upgraded."),
+                 ("Technology and IP", "Nearly £2 billion over ten years in the Future Combat Air System Technology Initiative, to invest in UK design engineering skills and generate UK intellectual property."),
+                 ("Typhoon's successor", "A new acquisition programme, with a strategic outline business case by the end of 2018 and an initial acquisition decision by the end of 2020."),
+                 ("National value", "A National Value Framework to balance military capability, international influence, and economic and prosperity benefits."),
+                 ("Partners", "International partnering as fundamental, building on Tornado, Typhoon and F-35."),
+                 ("Industry", "A more open, sustainable industrial base that invests in its own future and breaks the cycle of ever-longer, more expensive programmes.")],
+         offset_intro="The strategy puts UK intellectual property and design skills at the heart of national value. {ask}",
+         questions=["Could {offset} on future air purchases from overseas be judged in the same way, by the design skills and intellectual property it brings to the UK?",
+                    "Collaborative programmes such as GCAP and F-35 normally sit outside {offset}. Which other air purchases from overseas suppliers might be in scope?"]),
+
+    dict(key="dss", slug="defence-space-strategy.html", related=[('strategic-defence-review.html', 'The Strategic Defence Review 2025 in brief'), ('defence-investment-plan.html', 'The Defence Investment Plan in brief')], h1="The Defence Space Strategy in brief",
+         crumb="Defence Space Strategy", read="Read the strategy on GOV.UK", doc="strategy",
+         desc="A plain-English summary of the Defence Space Strategy, published in February 2022: UK Space Command, the £1.4 billion of new investment, and what it may mean for offset.",
+         lede="In February 2022 the Ministry of Defence published the Defence Space Strategy: Operationalising the Space Domain. It supports the National Space Strategy of September 2021 and sets out how Defence will protect and defend UK interests in space, now an operational domain alongside land, sea, air and cyberspace. It was published before the 2025 Strategic Defence Review and Defence Industrial Strategy, which now set the overall direction.",
+         why=["Daily life depends on space, from communications and banking to transport, weather forecasting and navigation, and so do military operations. The strategy treats space as contested: as well as natural hazards and debris, hostile actors seek advantage there.",
+              "UK Space Command leads space operations, the generation of forces and capability programmes, under a single joint command. The 2026 Defence Investment Plan continues to invest in it, including in space control."],
+         points_title="What the strategy does", points_sub="Its main measures; sums are over ten years.",
+         points=[("New money", "A further £1.4 billion, on top of existing commitments."),
+                 ("Secure communications", "More than £5 billion already committed to Skynet 6 satellite communications."),
+                 ("Surveillance from space", "Over £970 million for a range of sensors in orbit, such as radar satellite constellations."),
+                 ("Awareness and control", "Over £85 million for space domain awareness, and over £145 million to protect UK space capabilities against hostile acts."),
+                 ("Command and people", "Over £135 million to develop UK Space Command and its workforce, and a National Space Operations Centre with the UK Space Agency."),
+                 ("Own, collaborate or access", "A framework to decide which capabilities the UK must own on a sovereign basis, which it can share with allies, and which it can buy from the commercial market.")],
+         offset_intro="The &lsquo;own, collaborate or access&rsquo; framework is a deliberate choice about what the UK must control itself. {ask}",
+         questions=["Could {offset} help build UK capability in the areas the UK chooses to own?",
+                    "Where Defence buys space services commercially from overseas providers, could those purchases pass the {offset} threshold?"]),
+]
+
+
+def _fill(text, offset_word, ask):
+    return text.replace("{offset}", offset_word).replace("{ask}", ask)
+
+
+def summary_cap(s):
+    f = lambda x: _fill(x, "offset", "That raises questions for overseas suppliers and UK companies:")
+    url = GOVUK[s["key"]]
+    sections = []
+    sections.append(("why", "Why it matters", "", '<div class="prose">' + "".join(f"<p>{f(p)}</p>" for p in s["why"]) + "</div>"))
+    facts = "".join(f"<li><b>{k}</b><span>{f(v)}</span></li>" for k, v in s["points"])
+    sections.append(("main", s["points_title"], f'<p class="sub">{s["points_sub"]}</p>', f'<div><ul class="facts">{facts}</ul></div>'))
+    if s.get("more"):
+        items = "".join(f"<li>{f(m)}</li>" for m in s["more"])
+        sections.append(("more", s["more_title"], "", f'<div class="prose"><p>{s["more_intro"]}</p><ul>{items}</ul></div>'))
+    qs = "".join(f"<li>{f(q)}</li>" for q in s["questions"])
+    nxt = " and ".join(f'<a href="{h}">{t}</a>' for h, t in s["related"])
+    sections.append(("off", "What it means for offset", "", f"""<div class="prose">
+    <p>{f(s["offset_intro"])}</p>
+    <ul>{qs}</ul>
+    <p>Read next: {nxt}.</p>
+    <div class="note"><b>A plain-English summary, not legal or investment advice.</b> The <a href="{url}">{s["doc"]}</a> on GOV.UK is the authority. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</div>
+  </div>"""))
+    body = pagehead(s["h1"], s["lede"], [("policy-papers.html", "Policy papers"), s["crumb"]],
+                    f'<div class="actions"><a class="btn btn-brass" href="{url}">{s["read"]}</a><a class="btn btn-ghost" href="uk-offset-policy.html">The UK Offset Policy in brief</a></div>')
+    for i, (sid, title, sub, inner) in enumerate(sections):
+        body += f"""
+<section class="section{' stone' if i % 2 else ''}" aria-labelledby="{sid}-title"><div class="wrap two">
+  <div><span class="kicker" aria-hidden="true"></span><h2 id="{sid}-title">{title}</h2>{sub}</div>
+  {inner}
+</div></section>"""
+    return body + band()
+
+
+for _s in SUMMARIES:
+    PAGES[_s["slug"]] = dict(title=_s["h1"], desc=_s["desc"], body=summary_cap(_s))
+
+
 PAPERS = [
     ("UK offset", [
         ("The UK Offset Policy", "policy", "Ministry of Defence", "30 October 2026",
@@ -1368,11 +1569,11 @@ PAPERS = [
     ]),
     ("Defence and industry", [
         ("The Strategic Defence Review 2025: Making Britain Safer", "sdr", "Ministry of Defence", "2 June 2025",
-         "The government's root-and-branch review of UK Defence.", None),
+         "The government's root-and-branch review of UK Defence.", ("The Strategic Defence Review 2025 in brief", "strategic-defence-review.html")),
         ("Defence Industrial Strategy 2025: Making Defence an Engine for Growth", "dis", "Ministry of Defence", "8 September 2025",
-         "The defence sector plan of the UK's Modern Industrial Strategy.", None),
+         "The defence sector plan of the UK's Modern Industrial Strategy.", ("The Defence Industrial Strategy 2025 in brief", "defence-industrial-strategy.html")),
         ("The Defence Investment Plan", "dip", "Ministry of Defence", "30 June 2026",
-         "The major investment choices for UK Defence, backed by £298 billion over four years.", None),
+         "The major investment choices for UK Defence, backed by £298 billion over four years.", ("The Defence Investment Plan in brief", "defence-investment-plan.html")),
         ("The Defence Finance and Investment Strategy", "dfis", "Ministry of Defence", "1 December 2026",
          "How the Government will draw private finance and investment into UK defence, alongside public spending.",
          ("The Defence Finance and Investment Strategy in brief", "defence-finance-strategy.html")),
@@ -1383,17 +1584,17 @@ PAPERS = [
          "How Defence will involve industry in shaping capability problems before it sets requirements or launches competitions.",
          ("The Early Market Engagement Playbook in brief", "early-market-engagement.html")),
         ("UK Defence Footprint 2026", "footprint", "Ministry of Defence", "27 October 2026",
-         "The Ministry of Defence's report on its spending with UK industry and the jobs it supports.", None),
+         "The Ministry of Defence's report on its spending with UK industry and the jobs it supports.", ("UK Defence Footprint 2026 in brief", "uk-defence-footprint.html")),
     ]),
     ("Land, sea, air and space", [
         ("Land Industrial Strategy", "lis", "Ministry of Defence", "May 2022",
-         "How the Army, the wider Ministry of Defence and industry will work together on land capability.", None),
+         "How the Army, the wider Ministry of Defence and industry will work together on land capability.", ("The Land Industrial Strategy in brief", "land-industrial-strategy.html")),
         ("Refresh to the National Shipbuilding Strategy", "nsbs", "Ministry of Defence", "March 2022",
-         "Naval and civil shipbuilding, with a 30-year pipeline of more than 150 government vessels.", None),
+         "Naval and civil shipbuilding, with a 30-year pipeline of more than 150 government vessels.", ("The National Shipbuilding Strategy refresh in brief", "national-shipbuilding-strategy.html")),
         ("Combat Air Strategy: An ambitious vision for the future", "cas", "Ministry of Defence", "July 2018",
-         "The UK's strategic approach to its combat air sector.", None),
+         "The UK's strategic approach to its combat air sector.", ("The Combat Air Strategy in brief", "combat-air-strategy.html")),
         ("Defence Space Strategy: Operationalising the Space Domain", "dss", "Ministry of Defence", "February 2022",
-         "How Defence will protect and defend UK and allied interests in space.", None),
+         "How Defence will protect and defend UK and allied interests in space.", ("The Defence Space Strategy in brief", "defence-space-strategy.html")),
     ]),
 ]
 
