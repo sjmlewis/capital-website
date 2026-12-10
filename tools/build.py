@@ -1303,7 +1303,7 @@ PAGES["uk-defence-spending.html"] = dict(title="How much UK defence money goes a
   <div><span class="kicker" aria-hidden="true"></span><h2 id="count-title">How it is counted</h2></div>
   <div class="prose">
     <p>The Ministry of Defence records its spending with industry by where the work is done, not by who owns the company. Work carried out in the UK by the British arms of overseas groups therefore counts as UK spending.</p>
-    <p>Not all of the money spent abroad can carry an offset obligation. The <a href="{OFFSET_POLICY_URL}">UK Offset Policy</a> normally applies to overseas contracts of £50 million or more, and not where workshare is already governed by a treaty or other government-to-government arrangement, as with collaborative programmes such as F-35 and AUKUS.</p>
+    <p>Not all of the money spent abroad can carry an offset obligation. The <a href="{OFFSET_POLICY_URL}">UK Offset Policy</a> normally applies to overseas contracts of £50 million or more. Collaborative programmes whose workshare is governed by a treaty or other government-to-government arrangement, such as F-35 and AUKUS, are outside it.</p>
     <p>The NATO figures are estimates in US dollars at 2026 prices and are not official statistics. The Ministry of Defence's figures are rounded, so totals may not add up exactly.</p>
   </div>
 </div></section>
@@ -1386,7 +1386,7 @@ SUMMARIES = [
                "An aim to increase full-time troops to at least 76,000 in the next Parliament"],
          offset_intro="The review calls Defence an engine for growth. The Defence Industrial Strategy that followed committed to an {offset} policy, and the UK Offset Policy was published on 30 October 2026. {ask}",
          questions=["Which of the review's large purchases, such as long-range weapons and air defence, will come from overseas suppliers and so may carry {offset} obligations?",
-                    "Programmes whose workshare is set by a treaty, such as AUKUS, normally sit outside {offset}. What does that leave in scope?",
+                    "Programmes whose workshare is set by a treaty, such as AUKUS, are outside {offset}. How much of the review's spending does that leave in scope?",
                     "How can UK companies, especially SMEs, win work in munitions, drones and the Digital Targeting Web?"]),
 
     dict(key="dis", slug="defence-industrial-strategy.html", related=[('defence-investment-plan.html', 'The Defence Investment Plan in brief'), ('early-market-engagement.html', 'The Early Market Engagement Playbook')], h1="The Defence Industrial Strategy 2025 in brief",
@@ -1424,7 +1424,7 @@ SUMMARIES = [
                  ("Innovation and people", "£1.6 billion for UK Defence Innovation, three above-inflation pay rises, and £9 billion over ten years for military housing.")],
          offset_intro="The Government has committed to spend 3% of GDP on defence in the next Parliament and, with NATO allies, 3.5% by 2035. {ask}",
          questions=["Which of these purchases will come from overseas suppliers and pass the £50 million threshold at which {offset} normally applies?",
-                    "Collaborative programmes such as GCAP and F-35 are in the plan. Where workshare is set by a treaty or government-to-government arrangement, {offset} normally does not apply. How much does that leave in scope?",
+                    "The plan includes collaborative programmes such as GCAP and F-35, whose workshare is set by treaties and government-to-government arrangements, so they are outside {offset}. How much of the plan's spending does that leave in scope?",
                     "Autonomy, munitions and air defence take much of the new money. How can UK suppliers position early for that work?"]),
 
     dict(key="footprint", slug="uk-defence-footprint.html", related=[('defence-investment-plan.html', 'The Defence Investment Plan in brief'), ('uk-defence-spending.html', 'How much UK defence money goes abroad')], h1="UK Defence Footprint 2026 in brief",
@@ -1500,7 +1500,7 @@ SUMMARIES = [
                  ("Industry", "A more open, sustainable industrial base that invests in its own future and breaks the cycle of ever-longer, more expensive programmes.")],
          offset_intro="The strategy puts UK intellectual property and design skills at the heart of national value. {ask}",
          questions=["Could {offset} on future air purchases from overseas be judged in the same way, by the design skills and intellectual property it brings to the UK?",
-                    "Collaborative programmes such as GCAP and F-35 normally sit outside {offset}. Which other air purchases from overseas suppliers might be in scope?"]),
+                    "Collaborative programmes such as GCAP and F-35 are outside {offset}, because their workshare is set between governments. Which other air purchases from overseas suppliers might be in scope?"]),
 
     dict(key="dss", slug="defence-space-strategy.html", related=[('strategic-defence-review.html', 'The Strategic Defence Review 2025 in brief'), ('defence-investment-plan.html', 'The Defence Investment Plan in brief')], h1="The Defence Space Strategy in brief",
          crumb="Defence Space Strategy", read="Read the strategy on GOV.UK", doc="strategy",
