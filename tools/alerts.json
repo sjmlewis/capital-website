@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in Capital's Claude project (Offset_Alerts_Sources.md). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "country": "Peru",
+      "title": "HD Hyundai reported close to a US$1.5bn deal to build two submarines with Peru's SIMA",
+      "summary": "South Korea's HD Hyundai Heavy Industries is reported to be nearing a deal worth about US$1.5 billion to build two 1,500-tonne diesel-electric submarines with Peru's state shipyard SIMA at Callao, with a third possible. A letter of intent is expected at defence talks in Lima on 16 and 17 December, and the construction contract is now expected in the first quarter of 2027."
+    },
+    {
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "country": "Greece",
+      "title": "Hanwha Ocean, Lockheed Martin and ONEX team up for Greece's future submarines",
+      "summary": "Hanwha Ocean, Lockheed Martin and Greece's ONEX Shipyards signed an agreement in Manassas, Virginia, on 9 December to explore an offer for the Hellenic Navy's future submarines and local maintenance in Greece. It is not a contract, and no number of boats, value or timetable has been published."
+    },
+    {
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "country": "Netherlands",
+      "title": "Shield AI signs its first Dutch industrial participation agreement, covering V-BAT and X-BAT",
+      "summary": "Shield AI has signed an industrial participation agreement with the Commissariat for Military Production at the Dutch Ministry of Economic Affairs. The first projects include sourcing V-BAT components in the Netherlands, testing its Hivemind software with TNO and NLR, and research on the X-BAT; no value has been published."
+    },
+    {
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "country": "Brazil",
+      "title": "Brazilian Army in advanced talks with Türkiye for Bayraktar armed drones for the Amazon",
+      "summary": "The Brazilian Army is reported to be in advanced talks with the Turkish government to buy Baykar's Bayraktar drones, with the TB2 and TB3 named in its planning, for six bases across the Amazon region. Signature is expected in March 2027; no value has been disclosed."
+    },
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-14",
+      "country": "Greece",
+      "title": "Greece signs a €241.5m contract with Leonardo to support and upgrade seven C-27J aircraft",
+      "summary": "Greece's defence ministry has signed a €241.5 million (about US$262 million) follow-on support and avionics upgrade contract with Leonardo for the Hellenic Air Force's seven C-27J Spartan transport aircraft. The first aircraft will be upgraded in Italy and the other six in Greece with Leonardo staff, with on-site support at Elefsis Air Base."
+    },
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-14",
+      "country": "Netherlands",
+      "title": "Netherlands chooses Colt Canada's Modular Rail Rifle to replace its C7, C8 and HK416 rifles",
+      "summary": "The Dutch defence ministry has selected Colt Canada's Modular Rail Rifle for its regular forces, to be bought government to government through the Canadian Commercial Corporation, with a first-phase budget of €250 million to €1 billion. Contracts are expected in mid-2027; a separate special forces and Marines rifle, budgeted at €50 million to €250 million, is still to be chosen."
+    },
+    {
+      "date": "2026-12",
+      "added": "2026-12-14",
+      "country": "Australia",
+      "title": "Australia seeks industry information on a new lead-in fighter trainer to replace the Hawk 127",
+      "summary": "Australia's Department of Defence has issued a request for information for AIR 6002, a new lead-in fighter training system of aircraft, simulators and support to replace the RAAF's Hawk 127s, with responses due in early February 2027. It asks for Australian maintenance and upgrade capability; Australia uses Australian Industry Capability plans rather than offset."
+    },
+    {
+      "date": "2026-11-26",
+      "added": "2026-12-14",
+      "country": "Saudi Arabia",
+      "title": "Saudi Arabia lowers its civil Economic Participation threshold from SAR 100m to SAR 75m",
+      "summary": "Saudi Arabia's revised Economic Participation Policy replaces the fixed 35% obligation with tiered rates of 15% to 25%, cuts the performance guarantee from 15% to 10% and lowers the threshold from SAR 100 million to SAR 75 million (about US$20 million). It applies to obligations arising 120 days after publication in the official gazette; existing commitments stay under the old rules.",
+      "tag": "Rules"
+    },
+    {
+      "date": "2026-11-26",
+      "added": "2026-12-14",
+      "country": "United Kingdom",
+      "title": "UK says whether offset applies to its SA80 rifle replacement is yet to be decided",
+      "summary": "Defence minister Luke Pollard told Parliament that whether the UK offset policy will apply to Project GRAYBURN, the replacement for the SA80 rifle worth up to £2 billion, will depend on the procurement route chosen and the MOD Offset Authority's assessment. A tender notice is not expected until July 2027.",
+      "tag": "Rules"
+    },
     {
       "date": "2026-12-09",
       "added": "2026-12-10",
