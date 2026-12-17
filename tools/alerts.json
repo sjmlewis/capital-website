@@ -1,7 +1,56 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in the 'Website alerts: sources (private)' table of the Offset Opportunity Monitor's Programme Register (a Claude Doc). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "country": "Denmark",
+      "title": "Denmark signs a NOK 2.4bn deal for Kongsberg Joint Strike Missiles for its F-35s",
+      "summary": "Denmark has bought Kongsberg's Joint Strike Missile for its F-35 fighters, with support equipment and services, for about NOK 2.4 billion (about US$237.5 million). It is a government-to-government sale through Norway's defence procurement agency; the number of missiles has not been published."
+    },
+    {
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "country": "Netherlands",
+      "title": "Netherlands, Spain, Sweden and Germany order €2.42bn of Patriot GEM-T interceptors",
+      "summary": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture of Raytheon and MBDA Deutschland, a €2.42 billion contract for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden. They will be built at Schrobenhausen in Germany; Sweden's share is about SEK 1.6 billion, and the Dutch and Spanish shares have not been published."
+    },
+    {
+      "date": "2026-12-14",
+      "added": "2026-12-17",
+      "country": "Vietnam",
+      "title": "Vietnam buys three C-130J transport aircraft from the US for US$650m",
+      "summary": "The White House confirmed on 14 December that Vietnam is buying three Lockheed Martin C-130J Super Hercules aircraft for US$650 million, including US$100 million of US military financing, described as its largest US defence purchase. Three Sikorsky S-92 helicopters are also being bought; no delivery dates have been given."
+    },
+    {
+      "date": "2026-12-14",
+      "added": "2026-12-17",
+      "country": "Norway",
+      "title": "Norway awards Finland's Kewatec about NOK 120m for two Navy training vessels",
+      "summary": "Norway's Defence Materiel Agency has awarded Finnish shipyard Kewatec Aluboat a contract worth about NOK 120 million (about US$11.8 million) for two training vessels for the Royal Norwegian Navy, with an option for two more. The first is due in the second quarter of 2028, with navigation systems from Kongsberg Maritime and engines from Nogva."
+    },
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-17",
+      "country": "Norway",
+      "title": "Norway aims to sign its Type 26 frigate contract in April 2027, with six industrial programmes",
+      "summary": "Norway plans to put its purchase of British Type 26 frigates to parliament in the new year and to sign the contract in April 2027. The UK and Norway have set out six linked industrial programmes, subject to funding, including frigate support, space, battlefield radios and air defence, and their overall value must meet the requirements set by Norway's parliament."
+    },
+    {
+      "date": "2026-11-24",
+      "added": "2026-12-17",
+      "country": "Netherlands",
+      "title": "Netherlands moves to sign early for its Saab GlobalEye early-warning aircraft",
+      "summary": "The Dutch government has told parliament it plans to make its first binding commitments in December 2026 for a national Saab GlobalEye capability, bought government to government through Sweden. The Dutch contribution is put at between €250 million and €1 billion, and the economic affairs ministry has agreed industrial participation arrangements with its Swedish counterpart."
+    },
+    {
+      "date": "2026-11-17",
+      "added": "2026-12-17",
+      "country": "Brazil",
+      "title": "ACE Aeronautics signs an offset agreement for Brazil's Black Hawk helicopter programme",
+      "summary": "US company ACE Aeronautics and the Brazilian Air Force's São Paulo depot signed an agreement on 17 November on technology transfer and industrial cooperation, linked to their US$230 million contract for 11 Black Hawks and the upgrade of 13 more. A letter of intent covers adding further helicopters; no number or value has been published for either."
+    },
     {
       "date": "2026-12-10",
       "added": "2026-12-14",
