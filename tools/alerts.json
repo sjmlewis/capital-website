@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in Capital's Claude project (Offset_Alerts_Sources.md). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-21",
+      "country": "Denmark",
+      "title": "Denmark orders Saab Arthur D artillery-locating radars for SEK 700m",
+      "summary": "Denmark's defence procurement agency has ordered Saab's Arthur D artillery-locating radars, with vehicle integration and system support, worth SEK 700 million (about US$66.4 million). Deliveries begin in 2028, and Denmark has options to buy more systems; the number of radars has not been published."
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-21",
+      "country": "Brazil",
+      "title": "Brazil orders 16 more Gripen E fighters from Saab for about SEK 22.6bn",
+      "summary": "Saab has signed a contract amendment with Brazil's Ministry of Defence, through the Aeronautics Command, for 16 more Gripen E fighters worth about SEK 22.6 billion (about US$2.1 billion), taking Brazil's fleet to 52. Deliveries run to 2036; 15 aircraft under the existing contract are being built in Brazil by Embraer at Gavião Peixoto."
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-21",
+      "country": "Israel",
+      "title": "US notifies Congress of about US$7bn of proposed arms sales to Israel",
+      "summary": "The US State Department has notified Congress of proposed sales to Israel of about US$2.8 billion of 2,000-pound bombs and penetrator warheads, US$3.2 billion of Boeing guided munitions and US$1 billion of air defence interceptors. In the same round it notified a US$119 million sale, mainly of machine guns, to the UAE."
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "country": "Switzerland",
+      "title": "Switzerland signs for two more IRIS-T SLM air defence fire units from Diehl Defence",
+      "summary": "Germany's procurement office has signed contracts with Diehl Defence on Switzerland's behalf, under the European Sky Shield Initiative, for two more IRIS-T SLM fire units with additional missiles and spare parts. Parliament approved a CHF 1 billion commitment credit in September; the extra missiles are due from about 2028 and the fire units from 2030."
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "country": "Netherlands",
+      "title": "Netherlands orders GDELS M3 amphibious bridge and ferry systems for its Army",
+      "summary": "The Dutch Materiel and IT Command (COMMIT) has signed a contract with General Dynamics European Land Systems for the M3 amphibious bridge and ferry system for the Royal Netherlands Army. The number of vehicles, value and delivery dates have not been published."
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "country": "Peru",
+      "title": "Peru and South Korea sign agreements on submarines, K2 tanks and K808 armoured vehicles",
+      "summary": "During the South Korean President's visit, Peru and South Korea signed 12 cooperation agreements, including a SIMA Perú and Hyundai Heavy Industries shipbuilding memorandum, a framework on K2 tanks and K808 amphibious armoured vehicles aimed at technology transfer and local production, and a KAI and Seman Perú aerospace memorandum. No values were published."
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "country": "Finland",
+      "title": "Finland approves buying Elbit ATMOS truck-mounted guns for Navy coastal artillery",
+      "summary": "Finland's Ministerial Finance Committee backed the purchase of Elbit Systems Land's ATMOS truck-mounted guns on 17 December to replace the Navy's 130 mm coastal guns, and the defence minister gave the Defence Forces the go-ahead. The number of systems and value have not been published, and Finland is examining whether Israeli-sourced systems could be produced in Finland."
+    },
+    {
+      "date": "2026-12-14",
+      "added": "2026-12-21",
+      "country": "Morocco",
+      "title": "Morocco approves the bill creating DIFAA, with offset among its five tools",
+      "summary": "Morocco's Council of Ministers approved on 14 December the bill creating DIFAA, the defence and security industry agency, which will use industrial offset, public procurement, land, skills and innovation to build local industry. A second bill amends the law on defence equipment, weapons and ammunition; no offset rates or threshold have been published.",
+      "tag": "Rules"
+    },
+    {
+      "date": "2026-12-10",
+      "added": "2026-12-21",
+      "country": "Czech Republic",
+      "title": "Czech Republic signs a CZK 1.4bn contract with Diehl Defence for IRIS-T missiles for its Gripens",
+      "summary": "The Czech defence ministry has signed a contract worth about CZK 1.4 billion with Diehl Defence for IRIS-T air-to-air missiles to replace the AIM-9M Sidewinders on its Gripen fighters, with servicing, logistics, training and spares. Deliveries are due in 2029; the number of missiles has not been published."
+    },
+    {
+      "date": "2026-09-01",
+      "added": "2026-12-21",
+      "country": "Lithuania",
+      "title": "Lithuania raises its industrial cooperation threshold from €5m to €20m",
+      "summary": "Since 1 September 2026, Lithuania applies industrial cooperation only to defence purchases worth more than €20 million, up from €5 million, and calculates the 30% obligation on the quantities actually bought. The defence ministry now leads, and obligations under the five agreements signed since July 2024 exceed €100 million.",
+      "tag": "Rules"
+    },
     {
       "date": "2026-12-16",
       "added": "2026-12-17",
