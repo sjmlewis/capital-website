@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in Capital's Claude project (Offset_Alerts_Sources.md). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-24",
+      "country": "Switzerland",
+      "title": "Switzerland signs for eight Rheinmetall Skyranger 35 air defence fire units",
+      "summary": "armasuisse has concluded a contract in Bern with Rheinmetall Air Defence for eight Skyranger 35 fire units, each with four truck-mounted 35 mm guns and a command post, plus logistics and an initial batch of ammunition. The Swiss government put the value in the mid-hundreds of millions of francs; first parts are due in late 2028 and all units by early 2030."
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-24",
+      "country": "Saudi Arabia",
+      "title": "US clears a possible US$12bn sale of ballistic missile warning satellites to Saudi Arabia",
+      "summary": "The US State Department has approved a possible sale to Saudi Arabia of a ballistic missile warning and satellite communications system, with ground control stations and secure communications equipment, valued at up to US$12 billion. The prime contractor has not yet been chosen and is to be selected through a competition."
+    },
+    {
+      "date": "2026-12-19",
+      "added": "2026-12-24",
+      "country": "Denmark",
+      "title": "Denmark to buy more SAMP/T NG air defence systems for about DKK 8bn",
+      "summary": "Denmark's government and defence agreement parties have decided to buy more SAMP/T NG long-range air defence systems and Aster missiles, at about DKK 8 billion (about US$1.1 billion) over 2026 to 2035, with the order placed with Eurosam through OCCAR. Denmark and France also signed a declaration of their ambition to produce and maintain French air defence missiles in Denmark."
+    },
+    {
+      "date": "2026-11-24",
+      "added": "2026-12-24",
+      "country": "Peru",
+      "title": "Peru signs a US$33.9m contract with Thales for a Ground Master 400 Alpha radar",
+      "summary": "The Peruvian Air Force and Thales LAS France signed a US$33.9 million contract on 24 November for a Ground Master 400 Alpha long-range surveillance radar, running to August 2028. The radar will be operated by the Air Force's air defence group."
+    },
+    {
+      "date": "2026-11-23",
+      "added": "2026-12-24",
+      "country": "Denmark",
+      "title": "Denmark expands its Colt Canada rifle framework by DKK 1.314bn",
+      "summary": "Denmark's defence procurement agency has directly awarded Colt Canada a DKK 1.314 billion amendment to its framework for maintaining the C7 and C8 rifles, with an option to buy more M/25 rifles. Purchases are estimated at DKK 1.764 billion, capped at DKK 3.078 billion, and the framework runs to August 2033 with options to extend."
+    },
     {
       "date": "2026-12-21",
       "added": "2026-12-21",
