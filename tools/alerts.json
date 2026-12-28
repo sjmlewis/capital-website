@@ -1,7 +1,71 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in the 'Website alerts: sources (private)' table of the Offset Opportunity Monitor's Programme Register (a Claude Doc). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-28",
+      "country": "Pakistan",
+      "title": "Pakistan's Parliament passes a bill creating a new defence industry regulator",
+      "summary": "Pakistan's National Assembly and Senate have passed the Defence Industrial Production and Regulatory Authority of Pakistan Bill 2026, which folds the Ministry of Defence Production into a new authority covering the whole public and private defence industry. The authority will regulate defence procurement and issue approvals for arms imports and exports; no offset rules have been published.",
+      "tag": "Rules"
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-28",
+      "country": "Colombia",
+      "title": "Colombian Army suspends a COP 38.7bn drone purchase while three drone tenders are audited",
+      "summary": "The Colombian Army has suspended for 15 working days its tender for four fixed-wing vertical take-off drones, worth about COP 38,695 million, after warnings from the Inspector General's office. The President has ordered an audit of three Army drone purchases; no money has been paid."
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-28",
+      "country": "Austria",
+      "title": "Austria's €400m M-346 industrial cooperation is to be fully committed by the end of 2027",
+      "summary": "Industrial cooperation of about €400 million is tied to Austria's purchase of 12 Leonardo M-346 jets, worth about €1.6 billion, and the whole amount is to be committed by contract by the end of 2027, with projects due by 2035 and 2040. Leonardo reports €46 million of 2026 orders with just under 49 Austrian companies and research bodies; the first jet is due in December 2028."
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-28",
+      "country": "Slovakia",
+      "title": "Slovakia approves buying 40 Roketsan SUNGUR portable air defence systems from Turkey",
+      "summary": "Slovakia's government has approved buying 40 Turkish SUNGUR shoulder-fired air defence systems from Roketsan to replace its Soviet-era Igla sets, with a framework value of about €69.8 million. The package includes ammunition, logistics support, training and involvement of Slovak industry, and a government-to-government agreement with Turkey is to be signed by the end of June 2027."
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-28",
+      "country": "Lithuania",
+      "title": "Lithuania signs a €30m industrial cooperation agreement for military transport trucks",
+      "summary": "Lithuania's Defence Resources Agency has signed a €30 million industrial cooperation agreement with a maker of Mercedes-Benz vehicles, linked to its purchase of tractor units and trailers for moving military equipment. Specialised components and adapted chassis will be made in Lithuania, with hydraulic, electrical and electronic systems integrated there."
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-28",
+      "country": "Canada",
+      "title": "US clears a possible sale of up to 16 UH-60M Black Hawk helicopters to Canada, worth up to US$1.3bn",
+      "summary": "The US State Department has approved a possible sale to Canada of up to 16 Sikorsky UH-60M Black Hawk helicopters and up to 38 engines, with countermeasures and logistics support, valued at up to about US$1.3 billion. In the same round it cleared a possible US$80 million sale of Boeing aircraft infrared countermeasures to Canada."
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-28",
+      "country": "Egypt",
+      "title": "Egypt reported to have suspended approval of four Naval Group submarines over local-build terms",
+      "summary": "Egypt's Ministry of Defence is reported to have suspended its approval to buy four Blacksword Barracuda submarines from France's Naval Group, a deal reported at more than US$7 billion, after the two sides failed to agree on financing for building at Alexandria and Egypt's wish for rights to export locally built boats. China's Type 039A/B submarine is named as a possible rival."
+    },
+    {
+      "date": "2026-12-08",
+      "added": "2026-12-28",
+      "country": "United Kingdom",
+      "title": "US approves a possible US$115m sale of 10 Mark 41 vertical launching systems to the UK",
+      "summary": "The US State Department has notified Congress of a possible sale to the UK of 10 Lockheed Martin Mark 41 vertical launching systems for Royal Navy ships, with installation support, spares, software and training, estimated at US$115 million. The ships to receive them have not been named."
+    },
+    {
+      "date": "2026-11-10",
+      "added": "2026-12-28",
+      "country": "Spain",
+      "title": "Spain's €3.4bn Hawk air defence replacement and €792m NSM missile programmes still await award",
+      "summary": "Spain's Council of Ministers authorised the replacement of its Hawk air defence systems, valued at about €3,397 million, and Naval Strike Missiles for its submarines, about €792 million, on 10 November. Neither has yet been awarded or given Industry ministry financing, and the incoming government could revoke them."
+    },
     {
       "date": "2026-12-22",
       "added": "2026-12-24",
