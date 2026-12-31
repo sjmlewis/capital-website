@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "note": "Public offset alerts shown on the website: a weekly round-up of new defence sales above the offset thresholds. This file is the permanent record: never delete an item. The site shows only items whose 'added' date is within the last three weeks of 'updated' (at least eight items are always shown), so older items fall away from the pages but stay here. 'date' is when the event happened (YYYY-MM-DD, or YYYY-MM if only the month is known); 'added' is the date the item went on the site; 'tag' is optional ('Civil' or 'Rules'). Summaries are Capital's own words: one or two plain factual lines, with a short note on offset only where it is clear (for example, no offset because a purchase is SAFE-funded). Sources are not shown on the site and are not kept in this public file; they are recorded privately in the 'Website alerts: sources (private)' table of the Offset Opportunity Monitor's Programme Register (a Claude Doc). Internal scores, suggested services and verdicts from the Offset Opportunity Monitor never go here.",
   "items": [
+    {
+      "date": "2026-12-30",
+      "added": "2026-12-31",
+      "country": "Bulgaria",
+      "title": "Bulgaria approves buying strike-capable drones for its Air Force, worth up to €48.3m",
+      "summary": "Bulgaria's government approved on 30 December an investment project for medium- and high-end unmanned aerial systems with strike capability, for reconnaissance and surveillance of land and sea targets, at up to €48.3 million including contingencies. The package covers aircraft, ground stations, data terminals, precision weapons, training and two years of warranty support; no supplier has been named, and initial capability is targeted for mid-2027."
+    },
+    {
+      "date": "2026-12-29",
+      "added": "2026-12-31",
+      "country": "India",
+      "title": "India nears approval of three more Scorpene submarines, worth about ₹35,000 crore",
+      "summary": "India is reported to be moving towards a deal of about ₹35,000 crore (about US$3.8 billion) for three more Scorpene submarines for its Navy, to be built by Mazagon Dock Shipbuilders with France's Naval Group, with at least 60% Indian content and an Indian combat system. Cabinet Committee on Security approval is still needed, and signature is possible during the French President's expected visit in February 2027."
+    },
+    {
+      "date": "2026-12-12",
+      "added": "2026-12-31",
+      "country": "Greece",
+      "title": "Greece approves Air Force radar upgrades with the UK, with at least 25% Greek industrial participation",
+      "summary": "Greece's Government Council for National Security (KYSEA) approved on 12 December radar upgrades and technical support for the Air Force through an intergovernmental agreement with the UK, alongside G3 rifle upgrades, Switchblade loitering munitions, an Exocet life extension and F-16 and F-4 munitions. The new rules require at least 25% Greek industrial participation in the AR-327 radar, G3 and Heron-1 programmes; no values were published."
+    },
+    {
+      "date": "2026-12-11",
+      "added": "2026-12-31",
+      "country": "Peru",
+      "title": "Peruvian Army buys 67 KIA military trucks and protected vehicles for US$23.2m",
+      "summary": "The Peruvian Army's war materiel service has signed a US$23.2 million fixed-price contract, dated 11 December, with the Army's state-owned FAME S.A.C. for 40 KIA KMTV 6x6 trucks and 27 KLTV 4x4 protected vehicles, made by KIA Corporation in South Korea. Delivery is due within 180 days, to boost transport capacity for El Niño emergencies."
+    },
+    {
+      "date": "2026-09-09",
+      "added": "2026-12-31",
+      "country": "Croatia",
+      "title": "Croatia signs €33m contract with Thales to upgrade its Air Force combat communications",
+      "summary": "Croatia's defence minister signed a €33 million (excluding VAT) contract on 9 September with Thales and Croatia's Odašiljači i veze to upgrade the Air Force's combat communications from the F3 to the F4 standard, linking the ground with its new Rafale jets. The work runs from 2026 to 2030, with the Croatian partner preparing sites, installing and testing equipment and training staff."
+    },
     {
       "date": "2026-12-24",
       "added": "2026-12-28",
