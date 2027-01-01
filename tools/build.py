@@ -9,7 +9,6 @@ IN_TOOLS = os.path.basename(ROOT) == "tools"
 SITE = os.path.dirname(ROOT) if IN_TOOLS else os.path.join(ROOT, "site")
 ART = os.path.join(os.path.dirname(ROOT), ".artifact") if IN_TOOLS else os.path.join(ROOT, "artifact")
 DOMAIN = "https://www.capitaloffsetservices.com"
-YEAR = datetime.date.today().year
 EMAIL = "stephen.lewis@capitaloffsetservices.com"
 PHONE = "+44 (0)7776 226656"
 EMAIL_WBR = EMAIL.replace("@", "@<wbr>")  # lets the long address break after @ on small phones
@@ -641,7 +640,7 @@ FOOTER = f"""
   </div>
   <div class="legal"><div class="wrap">
     <span>Capital Services is a trading name of Capital Offset Services Limited, registered in England and Wales, company number 08803140.</span>
-    <span>© {YEAR} Capital Offset Services Limited</span>
+    <span>© Capital Offset Services Limited</span>
   </div></div>
 </footer>"""
 
